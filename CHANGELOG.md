@@ -1,5 +1,26 @@
 # Wat is er nieuw in Doelzicht
 
+## 0.2.8 (10 december 2026)
+
+**Overal de naam Doelzicht**
+- Je gegevens staan voortaan in de map **Doelzicht** in je gebruikersmap. Bij het eerste openen neemt Doelzicht ze automatisch over uit de oude map Klaskompas; die oude map blijft staan tot je ze zelf verwijdert.
+- De GitHub-pagina heet nu **S1n1k/doelzicht-releases** en het pakket **Doelzicht-Claude.zip**. Oude links werken nog. Had je een oudere versie? Die meldt deze update misschien niet: plak dan eenmalig de opdracht uit de handleiding in Claude Code.
+
+**Leerplan koppelen aan klassen**
+- Open een leerplan bij Leerplannen en vink de klassen aan waarvoor het geldt. Lesfiches, toetsen, de jaarplanning en het doelenoverzicht gebruiken dan die doelen.
+
+**Bestanden slepen**
+- Overal waar je een bestand kan kiezen (rooster, schoolkalender, leerplan, toetssjabloon, bestaande toetsen, Skore), kan je het nu ook naar het vak slepen.
+
+**Exporteren naar Word, PDF en Excel, overal**
+- Elk blad kan nu ook naar Excel, en Skore-resultaten, de jaarplanning, het uurrooster en de schoolkalender kan je naar Word, PDF en Excel exporteren.
+
+**Zie dat alles bewaard is**
+- Onderaan in de zijbalk staat wanneer je gegevens het laatst bewaard zijn. Lukt bewaren niet, dan kleurt de melding oranje.
+
+**Rustigere Instellingen**
+- Instellingen zijn verdeeld over vier tabbladen: Jij en je klassen, Claude, Weergave, en Gegevens en hulp.
+
 ## 0.2.7 (10 december 2026)
 
 **Nieuw: Vaktaal**

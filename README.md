@@ -9,7 +9,7 @@ Doelzicht is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: Doelzicht installeren](HANDLEIDING.md)**
 
-Nieuwste versie: **0.2.7** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.8** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in Doelzicht altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
@@ -60,13 +60,13 @@ Hoe je Doelzicht in je Claude-account zet en bijwerkt, staat in de **[handleidin
 
 ## Feedback of een fout gevonden?
 
-Gebruik **Instellingen › Feedback** in Doelzicht, of [maak hier een melding](https://github.com/S1n1k/klaskompas-releases/issues/new). Deze pagina is openbaar: zet er geen gegevens van leerlingen in.
+Gebruik **Instellingen › Feedback** in Doelzicht, of [maak hier een melding](https://github.com/S1n1k/doelzicht-releases/issues/new). Deze pagina is openbaar: zet er geen gegevens van leerlingen in.
 
 ---
 
-Deze repository bevat alleen de bestanden om Doelzicht in Claude te zetten (bij [Releases](https://github.com/S1n1k/klaskompas-releases/releases)); de broncode is niet openbaar. De Windows-app wordt niet meer aangeboden.
+Deze repository bevat alleen de bestanden om Doelzicht in Claude te zetten (bij [Releases](https://github.com/S1n1k/doelzicht-releases/releases)); de broncode is niet openbaar. De Windows-app wordt niet meer aangeboden.
 
 ## Rechten
 
 © 2026 de maker van Doelzicht. Alle rechten voorbehouden.
-Doelzicht is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/klaskompas-releases/issues/new).
+Doelzicht is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/doelzicht-releases/issues/new).
