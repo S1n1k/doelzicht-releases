@@ -1,5 +1,34 @@
 # Wat is er nieuw in Doelzicht
 
+## 0.2.10 (10 december 2026)
+
+**TOP-X project: de volledige checklist met één knop**
+- Nieuw onderdeel **TOP-X project**. Kies klas, vak, thema en aantal lestijden en klik op **Werk de volledige checklist af**. Claude volgt de TOP-X checklist die je in de uploadzone zette, onderdeel per onderdeel, en maakt alle documenten die je als leraar nodig hebt: minimumdoelen in leerlingentaal, leerpad, fishing out, groepsopdracht, checkpoints, procesrubric, evaluatie, differentiatie, reflectie en afsluiting.
+- Je ziet live hoe de checklist afgewerkt wordt: per onderdeel ⏳ of ✓, een voortgangsbalk, en elk document verschijnt zodra het klaar is.
+- Elk document is apart te bekijken, aan te passen en te exporteren. Met **Alles downloaden (zip)** krijg je alle documenten in Word plus een **PowerPoint** voor de klas (doelen zichtbaar, een dia per leerlingendocument, afsluiting). Stop je halverwege, dan blijft wat klaar is bewaard en maak je de rest later.
+
+**Alles als zip**
+- Op elk scherm met meerdere bladen (lesfiche, toets met sleutel, feedback per leerling, resultaten uit Skore, studie, vaktaal, doelenoverzicht) staat nu **⬇ Alles als zip**: alle bladen in één keer als Word-bestanden.
+
+**Uploadzone**
+- Nieuwe soorten documenten: **Leerlijn** (gaat ook mee bij het maken van je jaarplanning) en **TOP-X checklist**.
+
+**Wat heb ik al**
+- Nieuw onderdeel om je eigen bestaande materiaal in te lezen: lesvoorbereidingen, toetsen, examens, opdrachten en studietaken. Doelzicht neemt de inhoud letterlijk over, zodat je ze hier verder kan gebruiken.
+
+**Toetsen en evaluatie overzichtelijker**
+- Het scherm is opgedeeld in duidelijke tabbladen: **Toets**, **Rubric en feedback** en **Resultaten uit Skore**. Tabbladen zijn nu overal goed herkenbaar.
+- Bij een nieuwe toets kan Doelzicht meteen een rubric meemaken (vinkje "Maak er meteen een rubric bij").
+
+**Feedback automatisch in Skore (Smartschool) met Claude in Chrome**
+- Bij Resultaten uit Skore kopieer je een opdracht voor Claude in Chrome. Die vult het rapportcommentaar of de feedback per leerling in Skore in en controleert eerst of het aantal leerlingen en de punten kloppen. De opdracht bevat geen namen, alleen leerlingnummers. Let op: Claude in Chrome ziet de Skore-pagina zelf, dus ook de namen die daar staan.
+
+**Skore-export inlezen werkt nu ook zonder kolom "Naam"**
+- De puntenlijst die Skore naar Excel exporteert (klas bovenaan, evaluaties met datum, maximumscores en klasgemiddelde) wordt nu herkend. Subgroepen en het klasgemiddelde worden overgeslagen, en elke evaluatie krijgt haar datum erbij.
+
+**Duidelijk: namen gaan niet naar Claude**
+- Bij Resultaten uit Skore staat nu goed zichtbaar dat de namen van leerlingen op je pc blijven. Claude krijgt alleen "Leerling 1, 2, …" met hun scores, en namen en resultaten worden niet bewaard.
+
 ## 0.2.9 (10 december 2026)
 
 **Je assistent denkt mee**
