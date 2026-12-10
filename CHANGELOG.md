@@ -1,5 +1,11 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.12 (10 december 2026)
+
+- **Jouw AI-assistent van je school**: in Instellingen › Weergave › Persoonlijke assistent vul je nu de naam van je school in. Je assistent stelt zich dan voor als "Jouw persoonlijke AI-assistent van" jouw school. De schoolnaam komt, zoals vroeger, ook bovenaan toetsen zonder sjabloon.
+- **Opgelost**: het blauwe bolletje in de balk links bleef soms knipperen nadat Claude al klaar was (als je op dat scherm keek terwijl de opdracht afliep).
+
+
 ## 0.2.11 (10 december 2026)
 
 **Nieuwe naam: KrijtLijn**
