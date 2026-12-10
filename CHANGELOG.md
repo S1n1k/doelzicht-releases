@@ -58,4 +58,4 @@
 ## 0.1.0 (9 december 2026)
 
 Eerste versie: lesfiches met differentiatie, toetsen en examens, rubrics en feedback, jaarplanning, rooster en
-schoolagenda, leerplannen, uploadzone voor schooldocumenten, export naar Word, PDF, Excel en CSV, en automatische updates.
+schoolagenda, leerplannen, uploadzone voor schooldocumenten en export naar Word, PDF, Excel en CSV.
