@@ -4,6 +4,10 @@ Klaskompas is een Windows-app voor Vlaamse leerkrachten. Je bereidt er je lessen
 
 **[⬇ Download de nieuwste versie](https://github.com/S1n1k/klaskompas-releases/releases/latest)**
 
+Nieuwste versie: **0.2.0** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+
+![Lesfiche in Klaskompas](screenshots/lesfiche.png)
+
 ## Wat kun je ermee?
 
 - **Lesfiches** met differentiatie, afgestemd op je klas
@@ -14,6 +18,18 @@ Klaskompas is een Windows-app voor Vlaamse leerkrachten. Je bereidt er je lessen
 - **Leerplannen en schooldocumenten** waar de AI rekening mee houdt
 - **Export** naar Word, PDF, Excel en CSV
 - Een **persoonlijke assistent** die tips geeft op basis van je eigen lessen
+
+## Zo ziet het eruit
+
+| Toetsen en examens | Jaarplanning |
+|---|---|
+| ![Toetsen](screenshots/toetsen.png) | ![Jaarplanning](screenshots/jaarplanning.png) |
+
+| Schoolagenda |
+|---|
+| ![Schoolagenda](screenshots/agenda.png) |
+
+De schermafbeeldingen tonen verzonnen voorbeeldgegevens.
 
 ## Installeren
 
@@ -29,13 +45,17 @@ Krijg je de melding "Fout bij het schrijven naar bestand"? Dan koos je een map w
 - Een internetverbinding voor de AI-functies
 - Een eigen **API-sleutel van Anthropic** ([console.anthropic.com](https://console.anthropic.com/settings/keys)). Het verbruik wordt afgerekend op je Anthropic-account; een Claude-abonnement (Pro/Max) kun je hiervoor niet gebruiken.
 
+## Klaskompas in Claude (in test)
+
+Er wordt ook gewerkt aan een versie die in Claude zelf draait, zodat je je eigen Claude-account gebruikt en geen API-sleutel nodig hebt. Ook daar blijven je gegevens op je eigen pc. Deze versie is nog in test en nog niet openbaar; ze krijgt telkens dezelfde vernieuwingen als de Windows-app.
+
 ## Proefversie en licentie
 
 De proefversie bevat 15 AI-aanvragen. Daarna ontgrendel je de volledige versie met een licentiecode via **Instellingen › Licentie**. Alles wat geen AI gebruikt (planning, rooster, export) blijft werken.
 
 ## Updates
 
-Klaskompas zoekt zelf naar nieuwe versies en installeert ze wanneer je de app afsluit. Alle versies vind je bij [Releases](https://github.com/S1n1k/klaskompas-releases/releases).
+Klaskompas zoekt zelf naar nieuwe versies en installeert ze wanneer je de app afsluit. Alle versies vind je bij [Releases](https://github.com/S1n1k/klaskompas-releases/releases), wat er per versie veranderde in [CHANGELOG.md](CHANGELOG.md).
 
 ## Privacy
 
