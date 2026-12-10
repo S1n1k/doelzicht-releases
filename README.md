@@ -9,7 +9,7 @@ Doelzicht is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: Doelzicht installeren](HANDLEIDING.md)**
 
-Nieuwste versie: **0.2.8** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.9** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in Doelzicht altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
@@ -18,10 +18,9 @@ Nieuwste versie: **0.2.8** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 ## Wat kun je ermee?
 
 - **Lesfiches** met differentiatie, afgestemd op je klas
-- **Toetsen en examens** met verbetersleutel, en bestaande toetsen in bulk omzetten naar je eigen vaste opbouw
+- **Toetsen en evaluatie**: toetsen en examens met verbetersleutel, met de rubric en feedback er meteen onder; bestaande toetsen in bulk omzetten naar je eigen vaste opbouw
 - **Kwaliteitscheck** van toetsen en lesfiches naast het referentiekader voor onderwijskwaliteit (OK) van de inspectie
 - **Doelenoverzicht** met alle evaluaties per klas en vak chronologisch, klaar om te exporteren
-- **Rubrics en feedback**
 - **Vaktaal**: begrippenlijsten met eenvoudige uitleg of vertaling, woordkaartjes, invuloefeningen, woordwebben en taaltaken
 - **Resultaten uit Skore** (Excel-export): feedback, feedforward en rapportcommentaar per leerling. De namen blijven op je pc; Claude ziet alleen nummers in alfabetische volgorde
 - **Jaarplanning** op basis van je uurrooster en de schoolkalender
@@ -29,11 +28,11 @@ Nieuwste versie: **0.2.8** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 - **Leerplannen en schooldocumenten** (PDF, Word of Excel) waar de AI rekening mee houdt, met een checklist van wat Claude gebruikt en wat nog ontbreekt
 - **Keuze van het Claude-model** en een overzicht van je aanvragen
 - **Export** naar Word, PDF, Excel en CSV
-- Een **persoonlijke assistent** die tips geeft op basis van je eigen lessen
+- Een **persoonlijke assistent** die je doelen bewaakt, je week helpt voorbereiden, vragen over je eigen planning beantwoordt en na jouw ja zelf een lesfiche of toets maakt
 
 ## Zo ziet het eruit
 
-| Toetsen en examens | Jaarplanning |
+| Toetsen en evaluatie | Jaarplanning |
 |---|---|
 | ![Toetsen](screenshots/toetsen.png) | ![Jaarplanning](screenshots/jaarplanning.png) |
 

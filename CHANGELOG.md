@@ -1,5 +1,40 @@
 # Wat is er nieuw in Doelzicht
 
+## 0.2.9 (10 december 2026)
+
+**Je assistent denkt mee**
+- **Doelen bewaken:** gaf je een doel al enkele lessen maar toetste je het nog niet, dan zegt de assistent het en noemt hij je volgende toetsmoment. Eén klik en het toetsformulier staat klaar.
+- **Je week voorbereiden:** de assistent toont welke lessen van deze week nog geen lesfiche hebben. Met één knop maakt hij ze allemaal na elkaar.
+- **Vragen over je eigen gegevens:** vraag bijvoorbeeld "wanneer toetste ik doel 3 in 3A?" of "welke doelen heb ik nog niet gepland?". Hij antwoordt alleen met wat in Doelzicht staat.
+- **Zelf starten na jouw ja:** vraag "maak een toets over…" en de assistent vult alles in. Pas als je op **Ja, maak het** klikt, begint hij.
+- **Patronen:** vragen je toetsen voor een klas bijna alleen kennis, dan stelt de assistent een evenwichtigere verdeling voor.
+- In het venster van de assistent staat nu ook de naam van je school (in te vullen bij Instellingen).
+
+**Toetsen en evaluatie in één scherm**
+- Toetsen en examens en Rubrics en feedback zijn samengevoegd: de rubric staat onder de toets.
+- Een rubric volgt de schaal uit je vaste voorwaarden (bijvoorbeeld 5 niveaus in plaats van 4).
+
+**Meerdere klassen tegelijk**
+- Bij een lesfiche, toets, studietaak of opdracht kies je klassen uit je rooster met knoppen, en je kan er meerdere aanduiden. Het klasprofiel van alle gekozen klassen gaat mee.
+
+**Doelenoverzicht klopt met je jaarplanning**
+- "Getoetst op" toont nu de datums. Een nieuwe toets krijgt het eerstvolgende toetsmoment uit je jaarplanning als datum. Een toets zonder datum telt pas als getoetst als je "Afgenomen op" invult.
+
+**Vaste voorwaarden werken overal**
+- Je vaste voorwaarden gaan nu ook mee bij het omzetten van toetsen, toetssjablonen, studietaken, vaktaal en de kwaliteitscheck.
+
+**Stoppen en zien wat bezig is**
+- Een **Stop**-knop bij elke AI-opdracht: Claude houdt echt op en er wordt niets bewaard.
+- Een blauw bolletje in het menu toont waar Claude nog bezig is, een groen bolletje dat het klaar is.
+
+**Nieuw uitzicht**
+- Bovenaan de schermen van agenda, rooster, jaarplanning, doelen, leerplannen, uploads, sjablonen en instellingen staan overzichtskaarten met de belangrijkste cijfers.
+- Een duidelijkere animatie als je een bestand sleept en neerzet.
+- Standaardwaarden voor toetsen (aantal vragen, punten, duur, verdeling, vraagtypes) stel je zelf in bij Instellingen.
+
+**Gegevens opruimen**
+- Bij Instellingen › Gegevens: start een nieuw schooljaar, of wis per onderdeel en per schooljaar. Doelzicht maakt eerst een back-up.
+
 ## 0.2.8 (10 december 2026)
 
 **Overal de naam Doelzicht**
