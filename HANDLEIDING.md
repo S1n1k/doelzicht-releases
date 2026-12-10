@@ -1,41 +1,41 @@
-# Doelzicht installeren
+# KrijtLijn installeren
 
-Doelzicht werkt in Claude. Je gebruikt je **eigen Claude-abonnement**: geen API-sleutel, geen licentiecode. Je gegevens blijven op je eigen pc.
+KrijtLijn werkt in Claude. Je gebruikt je **eigen Claude-abonnement**: geen API-sleutel, geen licentiecode. Je gegevens blijven op je eigen pc.
 
-> ⚠️ **Nooit namen van leerlingen.** Typ nergens in Doelzicht namen of andere gegevens van leerlingen: niet in het klasprofiel, niet in een opdracht, niet in een opgeladen document. Gebruik altijd **nummers** ("Leerling 1", "Leerling 2"). Wat je aan de AI vraagt, gaat naar Anthropic.
+> ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen: niet in het klasprofiel, niet in een opdracht, niet in een opgeladen document. Gebruik altijd **nummers** ("Leerling 1", "Leerling 2"). Wat je aan de AI vraagt, gaat naar Anthropic.
 
-Vraag eerst toestemming aan de maker voordat je Doelzicht installeert (zie [Rechten](#rechten)).
+Vraag eerst toestemming aan de maker voordat je KrijtLijn installeert (zie [Rechten](#rechten)).
 
 ## Wat heb je nodig?
 - Een Claude-abonnement (Pro of hoger)
 - De Claude-app voor Windows of Mac ([claude.ai/download](https://claude.ai/download)). Claude Code zit daarin, in de tab **Code**.
 
-Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude downloadt en installeert Doelzicht zelf, met wat al in Windows of macOS zit. Ontbreekt er toch iets, dan installeert Claude niets zelf: het zegt je wat er ontbreekt.
+Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude downloadt en installeert KrijtLijn zelf, met wat al in Windows of macOS zit. Ontbreekt er toch iets, dan installeert Claude niets zelf: het zegt je wat er ontbreekt.
 
 ## Installeren
-1. Maak een lege map, bijvoorbeeld **Documenten\Doelzicht-installatie**. Gebruik niet de map **Doelzicht** in je gebruikersmap: daar komen later je gegevens.
+1. Maak een lege map, bijvoorbeeld **Documenten\KrijtLijn-installatie**. Gebruik niet de map **KrijtLijn** in je gebruikersmap: daar komen later je gegevens.
 2. Open de Claude-app, ga naar de tab **Code** en kies die map als werkmap.
 3. Kopieer deze opdracht en plak ze in Claude Code:
 
    ```
-   Zet Doelzicht in mijn Claude-account of werk het bij.
-   1. Download https://github.com/S1n1k/doelzicht-releases/releases/latest/download/Doelzicht-Claude.zip en pak het uit in de map "doelzicht-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er een programma, installeer dan niets: stop en zeg me wat er ontbreekt.
+   Zet KrijtLijn in mijn Claude-account of werk het bij.
+   1. Download https://github.com/S1n1k/doelzicht-releases/releases/latest/download/KrijtLijn-Claude.zip en pak het uit in de map "krijtlijn-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er een programma, installeer dan niets: stop en zeg me wat er ontbreekt.
    2. Publiceer die map met publish_files: elk bestand met zijn pad binnen die map als "as".
-   3. Heb ik al een artifact met de titel "Doelzicht" of "Klaskompas" (de oude naam)? Publiceer dan een nieuwe versie daarvan, met de titel "Doelzicht". Anders: maak een nieuwe privé-artifact met de titel "Doelzicht" en het icoon "target", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
+   3. Heb ik al een artifact met de titel "KrijtLijn", "Doelzicht" of "Klaskompas" (oude namen)? Publiceer dan een nieuwe versie daarvan, met de titel "KrijtLijn". Anders: maak een nieuwe privé-artifact met de titel "KrijtLijn" en het icoon "pencil", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
    4. Geef me de link.
    ```
 4. Claude vraagt onderweg toestemming, bijvoorbeeld om het bestand te downloaden en om te publiceren. Klik telkens op **Toestaan**. Dit duurt een paar minuten.
 5. Open de link die Claude je geeft.
-6. Claude vraagt of Doelzicht Claude mag gebruiken. Klik op **Toestaan**. Zonder die toestemming kan Doelzicht geen lesfiches of toetsen opstellen.
-7. In de browser bovenaan staat: **"Je werkt in de browser: hier wordt niets bewaard."** Klik daar op **Installeer als app** en volg de stappen van Claude. Doelzicht wordt dan een app op je pc, en vanaf dan open je hem zoals elke andere app.
-8. In de app bovenaan staat dat de app toegang tot je bestanden nodig heeft. Klik op **Geef toegang** en sta het toe. Je gegevens komen dan in de map **Doelzicht** in je gebruikersmap. Ze blijven alleen op je eigen pc.
+6. Claude vraagt of KrijtLijn Claude mag gebruiken. Klik op **Toestaan**. Zonder die toestemming kan KrijtLijn geen lesfiches of toetsen opstellen.
+7. In de browser bovenaan staat: **"Je werkt in de browser: hier wordt niets bewaard."** Klik daar op **Installeer als app** en volg de stappen van Claude. KrijtLijn wordt dan een app op je pc, en vanaf dan open je hem zoals elke andere app.
+8. In de app bovenaan staat dat de app toegang tot je bestanden nodig heeft. Klik op **Geef toegang** en sta het toe. Je gegevens komen dan in de map **KrijtLijn** in je gebruikersmap. Ze blijven alleen op je eigen pc.
 9. Typ je naam in het welkomvenster. Een rondleiding door de app start je bij **Instellingen**.
 10. **Weer (optioneel):** vul bij **Instellingen › Weergave › Plaats voor het weer** je gemeente in. Laat je dat leeg, dan toont het symbooltje het weer in Brussel.
 
 ## Bijwerken
-Had je de app al als Klaskompas? Dan werk je hem gewoon bij zoals hieronder: hij krijgt de nieuwe naam en neemt je gegevens bij het eerste openen over uit de oude map Klaskompas.
+Had je de app al als Doelzicht of Klaskompas? Dan werk je hem gewoon bij zoals hieronder: hij krijgt de nieuwe naam en neemt je gegevens bij het eerste openen over uit de oude map Doelzicht of Klaskompas.
 
-Is er een nieuwe versie, dan meldt je assistent het in de app. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt Doelzicht opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
+Is er een nieuwe versie, dan meldt je assistent het in de app. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt KrijtLijn opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
 
 Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https://github.com/S1n1k/doelzicht-releases) op **Watch › Custom › Releases** (je hebt daarvoor een GitHub-account nodig).
 
@@ -50,13 +50,13 @@ Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https:/
 ## Privacy
 - **Nooit namen of gegevens van leerlingen.** Gebruik in het klasprofiel en overal elders nummers ("Leerling 1"). Schrap namen ook uit documenten voordat je ze oplaadt.
 - Wat je aan de AI vraagt (onderwerp, doelen, sjablonen, schooldocumenten) gaat naar Anthropic om de tekst op te stellen.
-- Je gegevens staan alleen op je eigen pc, in de map **Doelzicht** in je gebruikersmap.
+- Je gegevens staan alleen op je eigen pc, in de map **KrijtLijn** in je gebruikersmap.
 - Voor het weersymbool gaat alleen de plaatsnaam naar Open-Meteo.
 
 ## Hulp nodig?
-Gebruik **Instellingen › Feedback** in Doelzicht, of [maak een melding](https://github.com/S1n1k/doelzicht-releases/issues/new). Die pagina is openbaar: zet er geen gegevens van leerlingen in.
+Gebruik **Instellingen › Feedback** in KrijtLijn, of [maak een melding](https://github.com/S1n1k/doelzicht-releases/issues/new). Die pagina is openbaar: zet er geen gegevens van leerlingen in.
 
 ## Rechten
 
-© 2026 de maker van Doelzicht. Alle rechten voorbehouden.
-Doelzicht is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/doelzicht-releases/issues/new).
+© 2026 de maker van KrijtLijn. Alle rechten voorbehouden.
+KrijtLijn is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/doelzicht-releases/issues/new).
