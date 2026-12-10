@@ -4,7 +4,7 @@ Klaskompas is een Windows-app voor Vlaamse leerkrachten. Je bereidt er je lessen
 
 **[⬇ Download de nieuwste versie](https://github.com/S1n1k/klaskompas-releases/releases/latest)**
 
-Nieuwste versie: **0.2.0** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.1** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 ![Lesfiche in Klaskompas](screenshots/lesfiche.png)
 
@@ -12,6 +12,8 @@ Nieuwste versie: **0.2.0** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 - **Lesfiches** met differentiatie, afgestemd op je klas
 - **Toetsen en examens** met verbetersleutel, en bestaande toetsen in bulk omzetten naar je eigen vaste opbouw
+- **Kwaliteitscheck** van toetsen en lesfiches naast het referentiekader voor onderwijskwaliteit (OK) van de inspectie
+- **Doelenoverzicht** met alle evaluaties per klas en vak chronologisch, klaar om te exporteren
 - **Rubrics en feedback**
 - **Jaarplanning** op basis van je uurrooster en de schoolkalender
 - **Schoolagenda**, studietaken en hybride lessen
