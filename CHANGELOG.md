@@ -1,4 +1,26 @@
-# Wat is er nieuw in Klaskompas
+# Wat is er nieuw in Doelzicht
+
+## 0.2.5 (10 december 2026)
+
+**Nieuwe naam: Doelzicht**
+- Klaskompas heet voortaan Doelzicht, met een nieuw logo: een oog met een doelwit als iris, zicht op je doelen. Je gegevens blijven gewoon waar ze waren.
+
+**Privacy**
+- Naar Claude gaat per leerling alleen nog een afgesproken maatregel (bv. "voorlezen, extra tijd"), nooit een diagnose.
+- Namen van leerlingen worden in elke vraag aan Claude vervangen door [leerling]; jouw naam gaat niet meer mee.
+- "Kopieer voor Smartschool" laat het klasprofiel weg en waarschuwt als er leerlinggegevens in de tekst lijken te staan.
+
+**Opgelost**
+- Een herhaling of een toets die nog moet komen, telt niet meer als "getoetst" bij je doelen.
+- Lesuren en klassen die anders geschreven zijn ("8:25" en "08:25", "3a" en "3A") worden herkend.
+- Een ingelezen schoolkalender vult je kalender aan in plaats van hem te overschrijven.
+- "Pas aan" bij een lesfiche bewaart wat je zelf in het blad veranderde.
+- Je werk wordt ook bewaard als je wegklikt of het tabblad verbergt.
+- Claude kijkt zijn antwoord na (puntentotaal, leerplancodes) en meldt het als iets niet klopt.
+
+**Toegankelijker**
+- Beter zichtbare focus, meer contrast, werkt op smalle schermen, en een schermlezer hoort de juiste paginatitel.
+- Geen automatische rondleiding of dagquote meer bij het opstarten; de rondleiding staat in Instellingen.
 
 ## 0.2.4 (10 december 2026)
 

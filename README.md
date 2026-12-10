@@ -1,14 +1,19 @@
-# Klaskompas
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="merk/doelzicht-banner-donker.png">
+  <img alt="Doelzicht" src="merk/doelzicht-banner.png" width="420">
+</picture>
 
-Klaskompas is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen mee voor en houdt je planning bij, met hulp van Claude. Klaskompas werkt in Claude zelf: je gebruikt je **eigen Claude-abonnement**, zonder API-sleutel of licentie, en je gegevens blijven op je eigen pc.
+*Vroeger Klaskompas. Zicht op je doelen, minder planlast.*
 
-📘 **[Handleiding: Klaskompas installeren](HANDLEIDING.md)**
+Doelzicht is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen mee voor en houdt je planning bij, met hulp van Claude. Doelzicht werkt in Claude zelf: je gebruikt je **eigen Claude-abonnement**, zonder API-sleutel of licentie, en je gegevens blijven op je eigen pc.
 
-Nieuwste versie: **0.2.4** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+📘 **[Handleiding: Doelzicht installeren](HANDLEIDING.md)**
 
-> ⚠️ **Nooit namen van leerlingen.** Gebruik in Klaskompas altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
+Nieuwste versie: **0.2.5** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
-![Lesfiche in Klaskompas](screenshots/lesfiche.png)
+> ⚠️ **Nooit namen van leerlingen.** Gebruik in Doelzicht altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
+
+![Lesfiche in Doelzicht](screenshots/lesfiche.png)
 
 ## Wat kun je ermee?
 
@@ -41,24 +46,24 @@ De schermafbeeldingen tonen verzonnen voorbeeldgegevens.
 - De Claude-app voor Windows of Mac, met Claude Code (tab **Code**). Andere programma's zijn niet nodig.
 - Toestemming van de maker (zie [Rechten](#rechten))
 
-Hoe je Klaskompas in je Claude-account zet en bijwerkt, staat in de **[handleiding](HANDLEIDING.md)**.
+Hoe je Doelzicht in je Claude-account zet en bijwerkt, staat in de **[handleiding](HANDLEIDING.md)**.
 
 ## Privacy
 
 - Je gegevens staan alleen op je eigen pc.
 - Wat je naar de AI stuurt (onderwerp, doelen, sjablonen, documenten) gaat naar Anthropic om de tekst op te stellen.
-- **Zet nooit namen of gegevens van leerlingen in Klaskompas.** Gebruik nummers.
+- **Zet nooit namen of gegevens van leerlingen in Doelzicht.** Gebruik nummers.
 - Voor het weersymbool gaat alleen een plaatsnaam naar Open-Meteo.
 
 ## Feedback of een fout gevonden?
 
-Gebruik **Instellingen › Feedback** in Klaskompas, of [maak hier een melding](https://github.com/S1n1k/klaskompas-releases/issues/new). Deze pagina is openbaar: zet er geen gegevens van leerlingen in.
+Gebruik **Instellingen › Feedback** in Doelzicht, of [maak hier een melding](https://github.com/S1n1k/klaskompas-releases/issues/new). Deze pagina is openbaar: zet er geen gegevens van leerlingen in.
 
 ---
 
-Deze repository bevat alleen de bestanden om Klaskompas in Claude te zetten (bij [Releases](https://github.com/S1n1k/klaskompas-releases/releases)); de broncode is niet openbaar. De Windows-app wordt niet meer aangeboden.
+Deze repository bevat alleen de bestanden om Doelzicht in Claude te zetten (bij [Releases](https://github.com/S1n1k/klaskompas-releases/releases)); de broncode is niet openbaar. De Windows-app wordt niet meer aangeboden.
 
 ## Rechten
 
-© 2026 de maker van Klaskompas. Alle rechten voorbehouden.
-Klaskompas is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/klaskompas-releases/issues/new).
+© 2026 de maker van Doelzicht. Alle rechten voorbehouden.
+Doelzicht is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/klaskompas-releases/issues/new).
