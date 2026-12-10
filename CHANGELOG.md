@@ -1,5 +1,14 @@
 # Wat is er nieuw in Klaskompas
 
+## 0.2.4 (10 december 2026)
+
+**Veiliger**
+- Een PDF inlezen is veiliger: een kwaadaardig PDF-bestand kan geen code meer uitvoeren.
+- Exporteren naar PDF gebruikt een nieuwere, veiligere versie van het onderdeel dat de PDF maakt.
+
+**Anders**
+- Klaskompas is er alleen nog in Claude. De Windows-app wordt niet meer aangeboden.
+
 ## 0.2.3 (10 december 2026)
 
 **Nieuw**

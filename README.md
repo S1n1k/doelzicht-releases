@@ -4,7 +4,7 @@ Klaskompas is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen 
 
 📘 **[Handleiding: Klaskompas installeren](HANDLEIDING.md)**
 
-Nieuwste versie: **0.2.3** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.4** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in Klaskompas altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
