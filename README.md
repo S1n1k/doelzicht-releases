@@ -9,7 +9,7 @@ KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)**
 
-Nieuwste versie: **0.2.11** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.12** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in KrijtLijn altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
