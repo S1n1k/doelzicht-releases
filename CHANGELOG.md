@@ -1,5 +1,15 @@
 # Wat is er nieuw in Doelzicht
 
+## 0.2.6 (10 december 2026)
+
+**Nieuw: resultaten uit Skore**
+- Exporteer in Skore (Smartschool) de punten van je klas naar Excel en kies dat bestand bij "Rubrics en feedback".
+- Claude schrijft per leerling feedback, feedforward en algemene commentaar voor het rapport van jouw vak. Je kunt alles aanpassen, per leerling kopiëren of naar Excel exporteren.
+- Namen gaan nooit naar Claude: leerlingen krijgen een nummer in alfabetische volgorde. Namen en punten worden niet bewaard.
+
+**Opgelost**
+- Bij het openen van een scherm verschijnt geen focusrand meer rond de titel.
+
 ## 0.2.5 (10 december 2026)
 
 **Nieuwe naam: Doelzicht**

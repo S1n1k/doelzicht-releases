@@ -9,7 +9,7 @@ Doelzicht is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: Doelzicht installeren](HANDLEIDING.md)**
 
-Nieuwste versie: **0.2.5** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.6** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in Doelzicht altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
@@ -22,6 +22,7 @@ Nieuwste versie: **0.2.5** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 - **Kwaliteitscheck** van toetsen en lesfiches naast het referentiekader voor onderwijskwaliteit (OK) van de inspectie
 - **Doelenoverzicht** met alle evaluaties per klas en vak chronologisch, klaar om te exporteren
 - **Rubrics en feedback**
+- **Resultaten uit Skore** (Excel-export): feedback, feedforward en rapportcommentaar per leerling. De namen blijven op je pc; Claude ziet alleen nummers in alfabetische volgorde
 - **Jaarplanning** op basis van je uurrooster en de schoolkalender
 - **Schoolagenda**, studietaken en hybride lessen
 - **Leerplannen en schooldocumenten** waar de AI rekening mee houdt
