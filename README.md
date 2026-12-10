@@ -4,7 +4,9 @@ Klaskompas is een Windows-app voor Vlaamse leerkrachten. Je bereidt er je lessen
 
 **[⬇ Download de nieuwste versie](https://github.com/S1n1k/klaskompas-releases/releases/latest)**
 
-Nieuwste versie: **0.2.1** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.2** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+
+📘 **[Handleiding: Klaskompas installeren](HANDLEIDING.md)** (Windows-app en Klaskompas in Claude)
 
 ![Lesfiche in Klaskompas](screenshots/lesfiche.png)
 
@@ -35,6 +37,9 @@ De schermafbeeldingen tonen verzonnen voorbeeldgegevens.
 
 ## Installeren
 
+De volledige uitleg, ook voor Klaskompas in Claude, staat in de **[handleiding](HANDLEIDING.md)**. Kort voor de Windows-app:
+
+
 1. Download `Klaskompas-Setup-x.y.z.exe` bij [de nieuwste versie](https://github.com/S1n1k/klaskompas-releases/releases/latest).
 2. Start het bestand. Windows kan waarschuwen dat de uitgever onbekend is (de installer is nog niet digitaal ondertekend): klik op **Meer informatie** en dan **Toch uitvoeren**.
 3. Kies **Alleen voor mij** en laat de voorgestelde map staan.
@@ -49,7 +54,7 @@ Krijg je de melding "Fout bij het schrijven naar bestand"? Dan koos je een map w
 
 ## Klaskompas in Claude (in test)
 
-Er wordt ook gewerkt aan een versie die in Claude zelf draait, zodat je je eigen Claude-account gebruikt en geen API-sleutel nodig hebt. Ook daar blijven je gegevens op je eigen pc. Deze versie is nog in test en nog niet openbaar; ze krijgt telkens dezelfde vernieuwingen als de Windows-app.
+Er wordt ook gewerkt aan een versie die in Claude zelf draait, zodat je je eigen Claude-account gebruikt en geen API-sleutel nodig hebt. Ook daar blijven je gegevens op je eigen pc. Deze versie is nog in test en nog niet openbaar; ze krijgt telkens dezelfde vernieuwingen als de Windows-app. Hoe je ze installeert, staat in de [handleiding](HANDLEIDING.md#b-klaskompas-in-claude).
 
 ## Proefversie en licentie
 
