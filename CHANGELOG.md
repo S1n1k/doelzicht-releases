@@ -1,5 +1,21 @@
 # Wat is er nieuw in Klaskompas
 
+## 0.2.2 (10 december 2026)
+
+**Opgelost**
+- Klaskompas in Claude: na een nieuwe versie hoef je je naam niet meer opnieuw in te geven. Klik bovenaan op "Geef toegang" en al je gegevens zijn er weer.
+- Je gegevens worden veiliger bewaard: ook een wijziging vlak voor het afsluiten of "Herstart nu" blijft bewaard, en het bestand kan niet meer beschadigd raken door twee keer kort na elkaar bewaren.
+- Wie snel van lesfiche, toets of studietaak wisselt, verliest geen getypte tekst meer.
+- Een klas hernoemen naar een bestaande klas voegt de leerlingen met noden samen in plaats van ze te wissen.
+- Na het herstellen van een back-up toont "Rubrics en feedback" geen oud rubric meer.
+- Excel-export: doelcodes zoals 3.10 blijven staan zoals ze zijn.
+- Lesuren staan in de juiste volgorde, ook als het uur zonder nul geschreven is (8:25).
+- De kwaliteitscheck ziet een breuk of datum niet meer aan voor punten.
+- Een toets maken uit een andere jaarplanning kiest de juiste lessen.
+- Exporteren naar een Word-bestand dat nog open staat, geeft een duidelijke melding. PDF met veel foto's lukt nu ook.
+- De dagelijkse quote verdwijnt vanzelf; het weersymbooltje staat rechts naast "Instellingen". Vul bij Instellingen je eigen plaats in voor het weer.
+- Duidelijkere Nederlandse meldingen als een AI-antwoord te lang is.
+
 ## 0.2.1 (10 december 2026)
 
 **Nieuw**
