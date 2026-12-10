@@ -1,5 +1,28 @@
 # Wat is er nieuw in Doelzicht
 
+## 0.2.7 (10 december 2026)
+
+**Nieuw: Vaktaal**
+- Maak per les of hoofdstuk een vaktaallijst: begrippen met uitleg, een voorbeeldzin, verwante woorden en woorden die je niet mag verwarren, plus schooltaalwoorden zoals "verklaar" of "vergelijk".
+- Toon de uitleg in eenvoudige taal of met een vertaling in de thuistaal.
+- Oefenmateriaal: woordkaartjes, een invuloefening, een woordweb en een CSV-bestand voor BookWidgets of Quizlet.
+- Koppel een vaktaallijst aan een lesfiche of studietaak. Bij Studie en hybride les kan je nu ook een taaltaak rond vaktaal laten maken.
+- De kwaliteitscheck van een toets meldt begrippen die in de klas nog niet aangebracht zijn. Een overzicht per klas toont welke vaktaal al aan bod kwam.
+
+**Nieuw: Wat Claude gebruikt**
+- Een checklist per soort opdracht: wat gaat mee naar Claude (schooldocumenten, leerplan, klasprofiel, sjabloon, voorwaarden) en wat moet je eerst nog regelen voor je laat genereren. Met een knop om het meteen in orde te brengen.
+
+**Nieuw: modelkeuze en verbruik**
+- Kies bij Instellingen welk Claude-model Doelzicht gebruikt (automatisch, Opus, Sonnet of Haiku), met uitleg over wat elk model doet en hoeveel het verbruikt.
+- Zie hoeveel AI-aanvragen je deze maand deed, met een link naar het verbruik van je Claude-abonnement.
+
+**Nieuw: kleurenschema's**
+- Kies een kleurenschema bij Instellingen, waaronder "Petrol en groen". Het 3D-logo kleurt automatisch mee.
+
+**Meer bestandssoorten**
+- Leerplannen kan je nu ook als Excel inlezen.
+- Toetssjablonen en schooldocumenten mogen ook Excel of PDF zijn.
+
 ## 0.2.6 (10 december 2026)
 
 **Nieuw: resultaten uit Skore**
