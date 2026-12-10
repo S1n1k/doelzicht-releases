@@ -38,7 +38,7 @@ De schermafbeeldingen tonen verzonnen voorbeeldgegevens.
 ## Wat heb je nodig?
 
 - Een Claude-abonnement (Pro of hoger)
-- De Claude-app voor Windows of Mac, met Claude Code (tab **Code**)
+- De Claude-app voor Windows of Mac, met Claude Code (tab **Code**). Andere programma's zijn niet nodig.
 - Toestemming van de maker (zie [Rechten](#rechten))
 
 Hoe je Klaskompas in je Claude-account zet en bijwerkt, staat in de **[handleiding](HANDLEIDING.md)**.

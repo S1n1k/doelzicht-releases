@@ -10,6 +10,8 @@ Vraag eerst toestemming aan de maker voordat je Klaskompas installeert (zie [Rec
 - Een Claude-abonnement (Pro of hoger)
 - De Claude-app voor Windows of Mac ([claude.ai/download](https://claude.ai/download)). Claude Code zit daarin, in de tab **Code**.
 
+Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude downloadt en installeert Klaskompas zelf, met wat al in Windows of macOS zit. Ontbreekt er toch iets, dan installeert Claude het voor je en vraagt het eerst je toestemming.
+
 ## Installeren
 1. Maak een lege map, bijvoorbeeld **Documenten\Klaskompas-installatie**. Gebruik niet de map **Klaskompas** in je gebruikersmap: daar komen later je gegevens.
 2. Open de Claude-app, ga naar de tab **Code** en kies die map als werkmap.
@@ -17,7 +19,7 @@ Vraag eerst toestemming aan de maker voordat je Klaskompas installeert (zie [Rec
 
    ```
    Zet Klaskompas in mijn Claude-account of werk het bij.
-   1. Download https://github.com/S1n1k/klaskompas-releases/releases/latest/download/Klaskompas-Claude.zip en pak het uit in de map "klaskompas-code" in deze werkmap (vervang wat er al stond).
+   1. Download https://github.com/S1n1k/klaskompas-releases/releases/latest/download/Klaskompas-Claude.zip en pak het uit in de map "klaskompas-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er toch een programma, installeer het dan zelf (op Windows met winget) en zeg me wat je installeerde.
    2. Publiceer die map met publish_files: elk bestand met zijn pad binnen die map als "as".
    3. Heb ik al een artifact met de titel "Klaskompas"? Publiceer dan een nieuwe versie daarvan. Anders: maak een nieuwe privé-artifact met de titel "Klaskompas" en het icoon "compass", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
    4. Geef me de link.
