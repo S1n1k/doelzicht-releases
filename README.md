@@ -4,7 +4,7 @@ Klaskompas is een Windows-app voor Vlaamse leerkrachten. Je bereidt er je lessen
 
 **[⬇ Download de nieuwste versie](https://github.com/S1n1k/klaskompas-releases/releases/latest)**
 
-Nieuwste versie: **0.2.2** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.3** (10 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 📘 **[Handleiding: Klaskompas installeren](HANDLEIDING.md)** (Windows-app en Klaskompas in Claude)
 
@@ -52,9 +52,9 @@ Krijg je de melding "Fout bij het schrijven naar bestand"? Dan koos je een map w
 - Een internetverbinding voor de AI-functies
 - Een eigen **API-sleutel van Anthropic** ([console.anthropic.com](https://console.anthropic.com/settings/keys)). Het verbruik wordt afgerekend op je Anthropic-account; een Claude-abonnement (Pro/Max) kun je hiervoor niet gebruiken.
 
-## Klaskompas in Claude (in test)
+## Klaskompas in Claude
 
-Er wordt ook gewerkt aan een versie die in Claude zelf draait, zodat je je eigen Claude-account gebruikt en geen API-sleutel nodig hebt. Ook daar blijven je gegevens op je eigen pc. Deze versie is nog in test en nog niet openbaar; ze krijgt telkens dezelfde vernieuwingen als de Windows-app. Hoe je ze installeert, staat in de [handleiding](HANDLEIDING.md#b-klaskompas-in-claude).
+Heb je een Claude-abonnement (Pro of hoger)? Dan kun je Klaskompas met Claude Code in je eigen Claude-account zetten: je gebruikt je eigen abonnement, zonder API-sleutel of licentie, en je gegevens blijven op je eigen pc. Vraag eerst toestemming aan de maker. Hoe het werkt, staat in [deel C van de handleiding](HANDLEIDING.md#c-klaskompas-zelf-in-je-claude-account-zetten).
 
 ## Proefversie en licentie
 
@@ -78,3 +78,9 @@ Gebruik **Instellingen › Feedback** in de app, of [maak hier een melding](http
 ---
 
 Deze repository bevat alleen de installers en updates; de broncode is niet openbaar.
+
+## Rechten
+
+© 2026 de maker van Klaskompas. Alle rechten voorbehouden.
+Klaskompas is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/klaskompas-releases/issues/new).
+

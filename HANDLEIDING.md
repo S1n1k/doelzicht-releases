@@ -1,6 +1,6 @@
 # Klaskompas installeren
 
-Klaskompas bestaat in twee versies. Ze doen hetzelfde en krijgen telkens dezelfde vernieuwingen. Het verschil zit in hoe de AI betaald wordt en waar je ze opent.
+Klaskompas bestaat in twee versies: een Windows-app en Klaskompas in Claude. Ze doen hetzelfde en krijgen telkens dezelfde vernieuwingen. Het verschil zit in hoe de AI betaald wordt en waar je ze opent.
 
 | | Windows-app | Klaskompas in Claude |
 |---|---|---|
@@ -10,7 +10,8 @@ Klaskompas bestaat in twee versies. Ze doen hetzelfde en krijgen telkens dezelfd
 | Je gegevens | Op je eigen pc | Op je eigen pc (als app geïnstalleerd), in de browser nergens |
 | Spraak | Op je pc omgezet | Via Claude omgezet |
 
-Heb je al een Claude-abonnement? Kies dan **Klaskompas in Claude**. Anders kies je de **Windows-app**.
+Heb je al een Claude-abonnement (Pro of hoger)? Zet Klaskompas dan zelf in je Claude-account (**deel C**). Anders kies je de **Windows-app** (deel A).
+Deel B is voor wie Klaskompas in Claude al via een link kreeg, binnen dezelfde Claude-organisatie.
 
 ---
 
@@ -68,10 +69,49 @@ Klaskompas in Claude werkt zichzelf bij telkens je het opent. Na elke nieuwe ver
 
 ---
 
-## Privacy (beide versies)
+## C. Klaskompas zelf in je Claude-account zetten
+
+Zo gebruik je Klaskompas met je **eigen Claude-abonnement**, zonder API-sleutel en zonder licentiecode. Je laat Claude Code de app in je eigen account zetten. Vraag eerst toestemming aan de maker (zie [Rechten](#rechten)).
+
+### Wat heb je nodig?
+- Een Claude-abonnement (Pro of hoger)
+- De Claude-app voor Windows of Mac ([claude.ai/download](https://claude.ai/download)). Claude Code zit daarin, in de tab **Code**.
+
+### Stappen
+1. Maak een lege map, bijvoorbeeld **Documenten\Klaskompas-installatie**. Gebruik niet de map **Klaskompas** in je gebruikersmap: daar komen later je gegevens.
+2. Open de Claude-app, ga naar de tab **Code** en kies die map als werkmap.
+3. Kopieer deze opdracht en plak ze in Claude Code:
+
+   ```
+   Zet Klaskompas in mijn Claude-account of werk het bij.
+   1. Download https://github.com/S1n1k/klaskompas-releases/releases/latest/download/Klaskompas-Claude.zip en pak het uit in de map "klaskompas-code" in deze werkmap (vervang wat er al stond).
+   2. Publiceer die map met publish_files: elk bestand met zijn pad binnen die map als "as".
+   3. Heb ik al een artifact met de titel "Klaskompas"? Publiceer dan een nieuwe versie daarvan. Anders: maak een nieuwe privé-artifact met de titel "Klaskompas" en het icoon "compass", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
+   4. Geef me de link.
+   ```
+4. Claude vraagt onderweg toestemming, bijvoorbeeld om het bestand te downloaden en om te publiceren. Klik telkens op **Toestaan**. Dit duurt een paar minuten.
+5. Open de link die Claude je geeft. Ga verder met **stap 2 van deel B** (Toestaan, Installeer als app, Geef toegang, je naam).
+
+### Bijwerken
+Is er een nieuwe versie, dan meldt je assistent het in de app. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt Klaskompas opnieuw toegang tot je bestanden: klik op **Geef toegang**. Je gegevens blijven gewoon staan.
+
+Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https://github.com/S1n1k/klaskompas-releases) op **Watch › Custom › Releases** (je hebt daarvoor een GitHub-account nodig).
+
+### Problemen
+- **Claude Code kan geen artifact publiceren**: dat hangt af van je Claude-account. Gebruik dan de Windows-app (deel A).
+- **De melding over een nieuwe versie komt niet**: ze verschijnt alleen in de geïnstalleerde app, en alleen als je pc internet heeft.
+
+---
+
+## Privacy (alle versies)
 - Wat je aan de AI vraagt (onderwerp, doelen, sjablonen, schooldocumenten) gaat naar Anthropic om de tekst op te stellen.
 - Zet geen namen of gegevens van leerlingen in Klaskompas. Bij het klasprofiel gebruik je nummers ("Leerling 1").
 - Voor het weersymbool gaat alleen de plaatsnaam naar Open-Meteo.
 
 ## Hulp nodig?
 Gebruik **Instellingen › Feedback** in Klaskompas, of [maak een melding](https://github.com/S1n1k/klaskompas-releases/issues/new). Die pagina is openbaar: zet er geen gegevens van leerlingen in.
+
+## Rechten
+
+© 2026 de maker van Klaskompas. Alle rechten voorbehouden.
+Klaskompas is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/klaskompas-releases/issues/new).

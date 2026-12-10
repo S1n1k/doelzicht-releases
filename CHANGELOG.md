@@ -1,5 +1,12 @@
 # Wat is er nieuw in Klaskompas
 
+## 0.2.3 (10 december 2026)
+
+**Nieuw**
+- Collega's kunnen Klaskompas zelf in hun eigen Claude-account zetten, met hun eigen abonnement en zonder API-sleutel. Zie deel C van de handleiding.
+- Wie Klaskompas zo gebruikt, krijgt van de assistent een melding als er een nieuwe versie is, met een knop die de opdracht om bij te werken kopieert.
+- Bij Instellingen › Versie staat nu wie de rechten heeft: Klaskompas kopiëren of doorsturen mag alleen met toestemming van de maker.
+
 ## 0.2.2 (10 december 2026)
 
 **Opgelost**
