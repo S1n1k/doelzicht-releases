@@ -1,4 +1,20 @@
-# Wat is er nieuw in Doelzicht
+# Wat is er nieuw in KrijtLijn
+
+## 0.2.11 (10 december 2026)
+
+**Nieuwe naam: KrijtLijn**
+- Doelzicht heet nu **KrijtLijn**. Je gegevens worden bij het eerste openen vanzelf overgenomen uit je oude map (Doelzicht of Klaskompas); de oude map blijft staan.
+- Nieuw, bewegend logo: een krijtje tekent een stijgende lijn op een schoolbordje in de kleur van je kleurenschema, met een stip als doel. Het blijft rustig doorlopen. Heb je in Windows "minder beweging" ingesteld, dan staat het stil.
+
+**TOP-X project op jouw maat**
+- Claude maakt eerst het plan en stelt per onderdeel van de checklist enkele **werkvormen** voor (bv. voorkennis activeren met een PowerPoint, fishing out met foto's, een mindmap, een quiz of een placemat). Jij kiest per onderdeel in een keuzelijst en klikt dan op **Maak de documenten**.
+- Pas je later een werkvorm aan, dan wordt alleen dat document opnieuw gemaakt, en pas als jij op de knop klikt.
+- Koos je een presentatie als werkvorm, dan zit die als PowerPoint in de zip.
+
+**Balk links naar jouw smaak** (Instellingen › Weergave)
+- **Gekleurde symbolen**: elk onderdeel een eigen kleur.
+- **Onderdelen verbergen** die je niet gebruikt. Je gegevens blijven bewaard en via Zoeken kan je ze nog openen.
+
 
 ## 0.2.10 (10 december 2026)
 
