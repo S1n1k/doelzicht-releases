@@ -19,7 +19,7 @@ Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude do
 
    ```
    Zet KrijtLijn in mijn Claude-account of werk het bij.
-   1. Download https://github.com/S1n1k/doelzicht-releases/releases/latest/download/KrijtLijn-Claude.zip en pak het uit in de map "krijtlijn-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er een programma, installeer dan niets: stop en zeg me wat er ontbreekt.
+   1. Download https://github.com/S1n1k/krijtlijn-releases/releases/latest/download/KrijtLijn-Claude.zip en pak het uit in de map "krijtlijn-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er een programma, installeer dan niets: stop en zeg me wat er ontbreekt.
    2. Publiceer die map met publish_files: elk bestand met zijn pad binnen die map als "as".
    3. Heb ik al een artifact met de titel "KrijtLijn", "Doelzicht" of "Klaskompas" (oude namen)? Publiceer dan een nieuwe versie daarvan, met de titel "KrijtLijn". Anders: maak een nieuwe privé-artifact met de titel "KrijtLijn" en het icoon "pencil", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
    4. Geef me de link.
@@ -37,7 +37,7 @@ Had je de app al als Doelzicht of Klaskompas? Dan werk je hem gewoon bij zoals h
 
 Is er een nieuwe versie, dan meldt je assistent het in de app. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt KrijtLijn opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
 
-Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https://github.com/S1n1k/doelzicht-releases) op **Watch › Custom › Releases** (je hebt daarvoor een GitHub-account nodig).
+Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https://github.com/S1n1k/krijtlijn-releases) op **Watch › Custom › Releases** (je hebt daarvoor een GitHub-account nodig).
 
 ## Problemen
 - **Claude Code kan geen artifact publiceren**: dat hangt af van je Claude-account. Vraag de maker om hulp.
@@ -54,9 +54,9 @@ Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https:/
 - Voor het weersymbool gaat alleen de plaatsnaam naar Open-Meteo.
 
 ## Hulp nodig?
-Gebruik **Instellingen › Feedback** in KrijtLijn, of [maak een melding](https://github.com/S1n1k/doelzicht-releases/issues/new). Die pagina is openbaar: zet er geen gegevens van leerlingen in.
+Gebruik **Instellingen › Feedback** in KrijtLijn, of [maak een melding](https://github.com/S1n1k/krijtlijn-releases/issues/new). Die pagina is openbaar: zet er geen gegevens van leerlingen in.
 
 ## Rechten
 
 © 2026 de maker van KrijtLijn. Alle rechten voorbehouden.
-KrijtLijn is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/doelzicht-releases/issues/new).
+KrijtLijn is bedoeld voor eigen gebruik door de leerkracht die het van de maker kreeg. Kopiëren, doorsturen, verspreiden, wijzigen of verkopen, geheel of gedeeltelijk, mag alleen met schriftelijke toestemming van de maker. Vraag toestemming via [een melding](https://github.com/S1n1k/krijtlijn-releases/issues/new).

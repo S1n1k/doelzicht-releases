@@ -1,5 +1,12 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.13 (10 december 2026)
+
+- De knop **⬇ Alles als zip** is nu geel, zodat je hem sneller vindt.
+- De GitHub-pagina heet nu **S1n1k/krijtlijn-releases**. Oude links werken nog.
+- **Opgelost**: bij een nieuwe versie zei de assistent dat je Claude Code moest openen in de map "krijtlijn-code". Dat moet de map zijn waarin "krijtlijn-code" staat, dezelfde map als bij de installatie.
+
+
 ## 0.2.12 (10 december 2026)
 
 - **Jouw AI-assistent van je school**: in Instellingen › Weergave › Persoonlijke assistent vul je nu de naam van je school in. Je assistent stelt zich dan voor als "Jouw persoonlijke AI-assistent van" jouw school. De schoolnaam komt, zoals vroeger, ook bovenaan toetsen zonder sjabloon.
@@ -36,11 +43,11 @@
 - Nieuwe soorten documenten: **Leerlijn** (gaat ook mee bij het maken van je jaarplanning) en **TOP-X checklist**.
 
 **Wat heb ik al**
-- Nieuw onderdeel om je eigen bestaande materiaal in te lezen: lesvoorbereidingen, toetsen, examens, opdrachten en studietaken. Doelzicht neemt de inhoud letterlijk over, zodat je ze hier verder kan gebruiken.
+- Nieuw onderdeel om je eigen bestaande materiaal in te lezen: lesvoorbereidingen, toetsen, examens, opdrachten en studietaken. KrijtLijn neemt de inhoud letterlijk over, zodat je ze hier verder kan gebruiken.
 
 **Toetsen en evaluatie overzichtelijker**
 - Het scherm is opgedeeld in duidelijke tabbladen: **Toets**, **Rubric en feedback** en **Resultaten uit Skore**. Tabbladen zijn nu overal goed herkenbaar.
-- Bij een nieuwe toets kan Doelzicht meteen een rubric meemaken (vinkje "Maak er meteen een rubric bij").
+- Bij een nieuwe toets kan KrijtLijn meteen een rubric meemaken (vinkje "Maak er meteen een rubric bij").
 
 **Feedback automatisch in Skore (Smartschool) met Claude in Chrome**
 - Bij Resultaten uit Skore kopieer je een opdracht voor Claude in Chrome. Die vult het rapportcommentaar of de feedback per leerling in Skore in en controleert eerst of het aantal leerlingen en de punten kloppen. De opdracht bevat geen namen, alleen leerlingnummers. Let op: Claude in Chrome ziet de Skore-pagina zelf, dus ook de namen die daar staan.
@@ -56,7 +63,7 @@
 **Je assistent denkt mee**
 - **Doelen bewaken:** gaf je een doel al enkele lessen maar toetste je het nog niet, dan zegt de assistent het en noemt hij je volgende toetsmoment. Eén klik en het toetsformulier staat klaar.
 - **Je week voorbereiden:** de assistent toont welke lessen van deze week nog geen lesfiche hebben. Met één knop maakt hij ze allemaal na elkaar.
-- **Vragen over je eigen gegevens:** vraag bijvoorbeeld "wanneer toetste ik doel 3 in 3A?" of "welke doelen heb ik nog niet gepland?". Hij antwoordt alleen met wat in Doelzicht staat.
+- **Vragen over je eigen gegevens:** vraag bijvoorbeeld "wanneer toetste ik doel 3 in 3A?" of "welke doelen heb ik nog niet gepland?". Hij antwoordt alleen met wat in KrijtLijn staat.
 - **Zelf starten na jouw ja:** vraag "maak een toets over…" en de assistent vult alles in. Pas als je op **Ja, maak het** klikt, begint hij.
 - **Patronen:** vragen je toetsen voor een klas bijna alleen kennis, dan stelt de assistent een evenwichtigere verdeling voor.
 - In het venster van de assistent staat nu ook de naam van je school (in te vullen bij Instellingen).
@@ -84,13 +91,13 @@
 - Standaardwaarden voor toetsen (aantal vragen, punten, duur, verdeling, vraagtypes) stel je zelf in bij Instellingen.
 
 **Gegevens opruimen**
-- Bij Instellingen › Gegevens: start een nieuw schooljaar, of wis per onderdeel en per schooljaar. Doelzicht maakt eerst een back-up.
+- Bij Instellingen › Gegevens: start een nieuw schooljaar, of wis per onderdeel en per schooljaar. KrijtLijn maakt eerst een back-up.
 
 ## 0.2.8 (10 december 2026)
 
-**Overal de naam Doelzicht**
-- Je gegevens staan voortaan in de map **Doelzicht** in je gebruikersmap. Bij het eerste openen neemt Doelzicht ze automatisch over uit de oude map Klaskompas; die oude map blijft staan tot je ze zelf verwijdert.
-- De GitHub-pagina heet nu **S1n1k/doelzicht-releases** en het pakket **Doelzicht-Claude.zip**. Oude links werken nog. Had je een oudere versie? Die meldt deze update misschien niet: plak dan eenmalig de opdracht uit de handleiding in Claude Code.
+**Nieuwe naam en gegevensmap** (de app heette toen Doelzicht)
+- Je gegevens kregen een nieuwe map in je gebruikersmap. Bij het eerste openen werden ze automatisch overgenomen uit de oude map; die bleef staan tot je ze zelf verwijderde.
+- De GitHub-pagina kreeg een nieuwe naam (nu **S1n1k/krijtlijn-releases**). Oude links werken nog. Had je een oudere versie? Die meldt een update misschien niet: plak dan eenmalig de opdracht uit de handleiding in Claude Code.
 
 **Leerplan koppelen aan klassen**
 - Open een leerplan bij Leerplannen en vink de klassen aan waarvoor het geldt. Lesfiches, toetsen, de jaarplanning en het doelenoverzicht gebruiken dan die doelen.
@@ -120,7 +127,7 @@
 - Een checklist per soort opdracht: wat gaat mee naar Claude (schooldocumenten, leerplan, klasprofiel, sjabloon, voorwaarden) en wat moet je eerst nog regelen voor je laat genereren. Met een knop om het meteen in orde te brengen.
 
 **Nieuw: modelkeuze en verbruik**
-- Kies bij Instellingen welk Claude-model Doelzicht gebruikt (automatisch, Opus, Sonnet of Haiku), met uitleg over wat elk model doet en hoeveel het verbruikt.
+- Kies bij Instellingen welk Claude-model KrijtLijn gebruikt (automatisch, Opus, Sonnet of Haiku), met uitleg over wat elk model doet en hoeveel het verbruikt.
 - Zie hoeveel AI-aanvragen je deze maand deed, met een link naar het verbruik van je Claude-abonnement.
 
 **Nieuw: kleurenschema's**
@@ -142,8 +149,8 @@
 
 ## 0.2.5 (10 december 2026)
 
-**Nieuwe naam: Doelzicht**
-- Klaskompas heet voortaan Doelzicht, met een nieuw logo: een oog met een doelwit als iris, zicht op je doelen. Je gegevens blijven gewoon waar ze waren.
+**Nieuwe naam en logo** (de app heette toen Doelzicht)
+- De app kreeg een nieuwe naam en een nieuw logo. Je gegevens bleven gewoon waar ze waren.
 
 **Privacy**
 - Naar Claude gaat per leerling alleen nog een afgesproken maatregel (bv. "voorlezen, extra tijd"), nooit een diagnose.
@@ -169,19 +176,19 @@
 - Exporteren naar PDF gebruikt een nieuwere, veiligere versie van het onderdeel dat de PDF maakt.
 
 **Anders**
-- Klaskompas is er alleen nog in Claude. De Windows-app wordt niet meer aangeboden.
+- KrijtLijn is er alleen nog in Claude. De Windows-app wordt niet meer aangeboden.
 
 ## 0.2.3 (10 december 2026)
 
 **Nieuw**
-- Collega's kunnen Klaskompas zelf in hun eigen Claude-account zetten, met hun eigen abonnement en zonder API-sleutel. Zie de handleiding.
-- Wie Klaskompas zo gebruikt, krijgt van de assistent een melding als er een nieuwe versie is, met een knop die de opdracht om bij te werken kopieert.
-- Bij Instellingen › Versie staat nu wie de rechten heeft: Klaskompas kopiëren of doorsturen mag alleen met toestemming van de maker.
+- Collega's kunnen KrijtLijn zelf in hun eigen Claude-account zetten, met hun eigen abonnement en zonder API-sleutel. Zie de handleiding.
+- Wie KrijtLijn zo gebruikt, krijgt van de assistent een melding als er een nieuwe versie is, met een knop die de opdracht om bij te werken kopieert.
+- Bij Instellingen › Versie staat nu wie de rechten heeft: KrijtLijn kopiëren of doorsturen mag alleen met toestemming van de maker.
 
 ## 0.2.2 (10 december 2026)
 
 **Opgelost**
-- Klaskompas in Claude: na een nieuwe versie hoef je je naam niet meer opnieuw in te geven. Klik bovenaan op "Geef toegang" en al je gegevens zijn er weer.
+- KrijtLijn in Claude: na een nieuwe versie hoef je je naam niet meer opnieuw in te geven. Klik bovenaan op "Geef toegang" en al je gegevens zijn er weer.
 - Je gegevens worden veiliger bewaard: ook een wijziging vlak voor het afsluiten blijft bewaard, en het bestand kan niet meer beschadigd raken door twee keer kort na elkaar bewaren.
 - Wie snel van lesfiche, toets of studietaak wisselt, verliest geen getypte tekst meer.
 - Een klas hernoemen naar een bestaande klas voegt de leerlingen met noden samen in plaats van ze te wissen.
