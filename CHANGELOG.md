@@ -1,5 +1,14 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.19 (11 december 2026)
+
+**Installeren**
+- De opdracht voor Claude Code opent KrijtLijn na het publiceren **meteen in je browser** en zegt wat je nog moet aanklikken: "Installeer als app" en "Geef toegang" (bij een update alleen "Geef toegang").
+
+**Rondleiding**
+- Wie KrijtLijn **voor het eerst** opent, doorloopt na het welkomvenster de **volledige rondleiding**. Sluit je de app halverwege, dan begint ze de volgende keer opnieuw. Later kun je ze nog altijd starten bij Instellingen.
+- De rondleiding is bijgewerkt: ze begint bij de **Uploadzone** en de checklist, en toont ook TOP-X, de leerlijn per graad en de scholenkoepel. De assistent praat er niet meer doorheen.
+
 ## 0.2.18 (11 december 2026)
 
 **Leerlijn per graad**
