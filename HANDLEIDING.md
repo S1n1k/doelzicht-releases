@@ -22,14 +22,14 @@ Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude do
    1. Download https://github.com/S1n1k/krijtlijn-releases/releases/latest/download/KrijtLijn-Claude.zip en pak het uit in de map "krijtlijn-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er een programma, installeer dan niets: stop en zeg me wat er ontbreekt.
    2. Publiceer die map met publish_files: elk bestand met zijn pad binnen die map als "as".
    3. Heb ik al een artifact met de titel "KrijtLijn", "Doelzicht" of "Klaskompas" (oude namen)? Publiceer dan een nieuwe versie daarvan, met de titel "KrijtLijn". Anders: maak een nieuwe privé-artifact met de titel "KrijtLijn" en het icoon "pencil", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
-   4. Geef me de link.
+   4. Open de link meteen in mijn standaardbrowser (Windows: start "" "<link>", macOS: open "<link>") en geef me de link. Zeg er in één zin bij wat ik nog moet doen: was KrijtLijn nieuw, klik dan in de browser op "Installeer als app" en daarna in de app op "Geef toegang"; was het een update, open dan de app en klik op "Geef toegang".
    ```
 4. Claude vraagt onderweg toestemming, bijvoorbeeld om het bestand te downloaden en om te publiceren. Klik telkens op **Toestaan**. Dit duurt een paar minuten.
-5. Open de link die Claude je geeft.
+5. De link gaat vanzelf open in je browser. Gebeurt dat niet, klik dan op de link die Claude je geeft.
 6. Claude vraagt of KrijtLijn Claude mag gebruiken. Klik op **Toestaan**. Zonder die toestemming kan KrijtLijn geen lesfiches of toetsen opstellen.
 7. In de browser bovenaan staat: **"Je werkt in de browser: hier wordt niets bewaard."** Klik daar op **Installeer als app** en volg de stappen van Claude. KrijtLijn wordt dan een app op je pc, en vanaf dan open je hem zoals elke andere app.
 8. In de app bovenaan staat dat de app toegang tot je bestanden nodig heeft. Klik op **Geef toegang** en sta het toe. Je gegevens komen dan in de map **KrijtLijn** in je gebruikersmap. Ze blijven alleen op je eigen pc.
-9. Typ je naam in het welkomvenster. Een rondleiding door de app start je bij **Instellingen**.
+9. Typ je naam in het welkomvenster. Daarna neemt KrijtLijn je mee door de volledige rondleiding (13 stappen): begin bij de Uploadzone en klik telkens op **Volgende**. Sluit je de app halverwege, dan begint de rondleiding de volgende keer opnieuw. Later start je ze opnieuw bij **Instellingen**.
 10. **Weer (optioneel):** vul bij **Instellingen › Weergave › Plaats voor het weer** je gemeente in. Het weersymbool staat naast KrijtLijn, bovenaan links. Laat je de plaats leeg, dan toont het het weer in Brussel.
 11. **Open laten na sluiten (optioneel):** klik bij **Instellingen › Sluiten** op **Zet in het systeemvak** en sta het toe. KrijtLijn krijgt dan een icoon rechts onderaan bij de klok. Sluit je het venster, dan blijft KrijtLijn meestal open op de achtergrond; klik op het icoon om het terug te halen. Echt afsluiten: rechtsklik op het icoon en kies **Exit**.
 
