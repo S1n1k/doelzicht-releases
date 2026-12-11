@@ -1,5 +1,17 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.15 (11 december 2026)
+
+**Rooster en kalender**
+- **Nieuw rooster in de loop van het schooljaar?** Vul bij "Geldig vanaf" de datum in en lees het nieuwe rooster in. Het oude blijft gelden tot de dag ervoor; met de keuzelijst bekijk je elke versie, en een versie die niet klopt verwijder je met één knop.
+- Bij uurrooster en kalender staat nu een klein **importtabje** met **Word**, **Excel**, **PDF** en **Foto**. Een kalender importeren vult aan wat er al staat.
+
+**Wissen**
+- De rode vuilbakjes in het menu zijn weg. Op elk scherm staat nu rechtsboven **Alles wissen** (klik twee keer). Er wordt eerst een back-up gemaakt.
+
+**Sluiten**
+- In Instellingen › **Sluiten** zet je KrijtLijn in het systeemvak (rechts onderaan, bij de klok). Sluit je dan het venster, dan blijft KrijtLijn meestal open op de achtergrond; klik op het icoon om het terug te halen. Echt afsluiten: rechtsklik op het icoon en kies Exit.
+
 ## 0.2.14 (11 december 2026)
 
 **Doelen zelf kiezen**

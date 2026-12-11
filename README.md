@@ -9,7 +9,7 @@ KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)**
 
-Nieuwste versie: **0.2.14** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.15** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in KrijtLijn altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
@@ -26,7 +26,7 @@ Nieuwste versie: **0.2.14** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 - **Doelenoverzicht** met alle evaluaties per klas en vak chronologisch, klaar om te exporteren
 - **Vaktaal**: begrippenlijsten met eenvoudige uitleg of vertaling, woordkaartjes, invuloefeningen, woordwebben en taaltaken
 - **Resultaten uit Skore** (Excel-export): feedback, feedforward en rapportcommentaar per leerling. De namen blijven op je pc; Claude ziet alleen nummers. Met Claude in Chrome vul je de feedback daarna automatisch in Skore in
-- **Jaarplanning** op basis van je uurrooster en de schoolkalender
+- **Jaarplanning** op basis van je uurrooster en de schoolkalender; verandert je rooster tijdens het schooljaar, dan voeg je een nieuwe versie toe vanaf een datum
 - **Schoolagenda**, studietaken en hybride lessen
 - **Leerplannen en schooldocumenten** (PDF, Word of Excel) waar de AI rekening mee houdt, met een checklist van wat Claude gebruikt en wat nog ontbreekt
 - **Keuze van het Claude-model** en een overzicht van je aanvragen
