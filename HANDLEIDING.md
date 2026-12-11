@@ -32,10 +32,19 @@ Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude do
 9. Typ je naam in het welkomvenster. Een rondleiding door de app start je bij **Instellingen**.
 10. **Weer (optioneel):** vul bij **Instellingen › Weergave › Plaats voor het weer** je gemeente in. Laat je dat leeg, dan toont het symbooltje het weer in Brussel.
 
+## Claude in Chrome (optioneel, voor Skore)
+Wil je punten, feedback of rapportcommentaar automatisch laten invullen in **Skore** van Smartschool? Dan heb je de Chrome-extensie **Claude in Chrome** nodig.
+1. Open Google Chrome en ga naar [claude.ai/chrome](https://claude.ai/chrome). Klik op **Toevoegen aan Chrome** en bevestig.
+2. Klik rechtsboven in Chrome op het puzzelstukje en zet **Claude** vast. Meld je aan met hetzelfde Claude-account als voor KrijtLijn.
+3. In KrijtLijn ga je naar **Toetsen › Skore**, kies je het veld en klik je op **Kopieer opdracht voor Claude in Chrome**.
+4. Open Skore in Chrome, open Claude in Chrome en plak de opdracht. Claude controleert eerst of de volgorde en de punten kloppen.
+
+De opdracht bevat nooit namen, alleen leerlingnummers en punten. Kijk het resultaat altijd na voordat je iets publiceert in Skore.
+
 ## Bijwerken
 Had je de app al als Doelzicht of Klaskompas? Dan werk je hem gewoon bij zoals hieronder: hij krijgt de nieuwe naam en neemt je gegevens bij het eerste openen over uit de oude map Doelzicht of Klaskompas.
 
-Is er een nieuwe versie, dan meldt je assistent het in de app. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt KrijtLijn opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
+KrijtLijn kijkt bij elk openen of er een nieuwe versie is. Is die er, dan staat je assistent in vuur en vlam, met het label **Nieuwe versie!**, en zwaait hij naar je. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt KrijtLijn opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
 
 Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https://github.com/S1n1k/krijtlijn-releases) op **Watch › Custom › Releases** (je hebt daarvoor een GitHub-account nodig).
 
