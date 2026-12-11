@@ -1,5 +1,27 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.14 (11 december 2026)
+
+**Doelen zelf kiezen**
+- Bij lesfiche, toetsen, examens, opdrachten, studietaak, vaktaal en TOP-X staat nu **🎯 Kies doelen uit het leerplan**. Vink de doelen aan die je wil, zoek op code of woord, en zie bij elk doel of het nog open, gepland, gegeven of al getoetst is. Claude werkt dan precies die doelen uit.
+- Een toets, examen of opdracht kan nu ook alleen vanuit gekozen doelen, zonder jaarplanning of lesfiche.
+
+**Nieuwe versie? Dat zie je meteen**
+- KrijtLijn kijkt bij elk openen of er een nieuwe versie is. Is die er, dan staat je assistent in vuur en vlam, met het label **🔥 Nieuwe versie!**, en zwaait hij naar je.
+
+**Exporteren**
+- Onder elk blad staat een klein tabje met **Word**, **Excel**, **PDF** en **ZIP** naast elkaar. ZIP bewaart alle bladen van het scherm in één keer.
+
+**TOP-X**
+- Bij elk onderdeel kun je nu altijd een **PowerPoint** kiezen, of zelf een **eigen werkvorm** intypen.
+- Is een document een presentatie, dan maak je er met één knop een PowerPoint van. Bij een fishing out met foto's staat in de notities welke foto je toont.
+
+**Rooster en instellingen**
+- **Roosters met datums** (bv. een examenrooster of proefwerkweek): laat Claude ze inlezen of maak ze zelf. Ze verschijnen in paars in je agenda.
+- In Instellingen vul je je **afkorting** in zoals op de roosters van de school (bv. LEHTH). Claude haalt dan alleen jouw lessen, examens en toezichten uit een schoolrooster.
+- Naast elk menu-item staat een rood **vuilbakje** om alles van dat scherm in één keer te wissen. Er wordt eerst een back-up gemaakt.
+
+
 ## 0.2.13 (10 december 2026)
 
 - De knop **⬇ Alles als zip** is nu geel, zodat je hem sneller vindt.
