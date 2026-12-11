@@ -5,6 +5,8 @@ Eerste keer? Volg het **[stappenplan met schermafbeeldingen](STAPPENPLAN.md)**.
 KrijtLijn werkt in Claude. Je gebruikt je **eigen Claude-abonnement**: geen API-sleutel, geen licentiecode. Je gegevens blijven op je eigen pc.
 
 > ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen: niet in het klasprofiel, niet in een opdracht, niet in een opgeladen document. Gebruik altijd **nummers** ("Leerling 1", "Leerling 2"). Wat je aan de AI vraagt, gaat naar Anthropic.
+>
+> Als extra vangnet: zet de namen van je leerlingen in de **namenlijst** (Instellingen › Gegevens en hulp › Privacy). Je kunt ze ook inlezen uit een Excel-, CSV-, PDF- of Word-bestand, of in de geïnstalleerde app uit een foto of scan. De lijst blijft op je pc. Elke naam uit die lijst wordt [leerling] in alles wat naar Claude gaat. Foto's en scans krijg je altijd eerst te zien: de geïnstalleerde app maakt de namen die ze herkent zwart, en je sleept zelf zwarte vakken over wat nog weg moet.
 
 Vraag eerst toestemming aan de maker voordat je KrijtLijn installeert (zie [Rechten](#rechten)).
 
@@ -23,7 +25,7 @@ Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude do
    Zet KrijtLijn in mijn Claude-account of werk het bij.
    1. Download https://github.com/S1n1k/krijtlijn-releases/releases/latest/download/KrijtLijn-Claude.zip en pak het uit in de map "krijtlijn-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er een programma, installeer dan niets: stop en zeg me wat er ontbreekt.
    2. Publiceer die map met publish_files: elk bestand met zijn pad binnen die map als "as".
-   3. Heb ik al een artifact met de titel "KrijtLijn", "Doelzicht" of "Klaskompas" (oude namen)? Publiceer dan een nieuwe versie daarvan, met de titel "KrijtLijn". Anders: maak een nieuwe privé-artifact met de titel "KrijtLijn" en het icoon "pencil", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
+   3. Heb ik al een artifact met de titel "KrijtLijn", "Doelzicht" of "Klaskompas" (oude namen)? Publiceer dan een nieuwe versie daarvan, met de titel "KrijtLijn"; heeft hij nog de capability dictation, declareer daarna desktop, sample (met images) en downloads zonder dictation. Anders: maak een nieuwe privé-artifact met de titel "KrijtLijn" en het icoon "pencil", en geef hem daarna de capabilities desktop, sample (met images) en downloads. Geen dictation (geen spraak: stemmen kunnen namen bevatten).
    4. Open de link meteen in mijn standaardbrowser (Windows: start "" "<link>", macOS: open "<link>") en geef me de link. Zeg er in één zin bij wat ik nog moet doen: was KrijtLijn nieuw, klik dan in de browser op "Installeer als app" en daarna in de app op "Geef toegang"; was het een update, open dan de app en klik op "Geef toegang".
    ```
 4. Claude vraagt onderweg toestemming, bijvoorbeeld om het bestand te downloaden en om te publiceren. Klik telkens op **Toestaan**. Dit duurt een paar minuten.

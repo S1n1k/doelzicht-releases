@@ -10,7 +10,7 @@ KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)** (kort, met problemen en privacy)
 
-Nieuwste versie: **0.2.23** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.24** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > [!IMPORTANT]
 > ### ☕ KrijtLijn is gratis. Help je mee om het zo te houden?
@@ -66,6 +66,8 @@ Hoe je KrijtLijn in je Claude-account zet en bijwerkt, staat in de **[handleidin
 - Je gegevens staan alleen op je eigen pc.
 - Wat je naar de AI stuurt (onderwerp, doelen, sjablonen, documenten) gaat naar Anthropic om de tekst op te stellen.
 - **Zet nooit namen of gegevens van leerlingen in KrijtLijn.** Gebruik nummers.
+- Extra vangnet: de **namenlijst** (Instellingen › Gegevens en hulp › Privacy). Elke naam daaruit wordt [leerling] in alles wat naar Claude gaat, en foto's en scans kijk je altijd eerst na. De lijst blijft op je pc.
+- **KrijtLijn verwijderen** (Instellingen › Gegevens en hulp) wist al je gegevens en geeft je een opdracht voor Claude Code die de rest opruimt.
 - Voor het weersymbool gaat alleen een plaatsnaam naar Open-Meteo.
 
 ## Feedback of een fout gevonden?

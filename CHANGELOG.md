@@ -1,5 +1,16 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.24 (11 december 2026)
+
+**Geen enkele leerlingnaam naar Claude**
+- Nieuw bij Instellingen › Gegevens en hulp › Privacy: een namenlijst met je leerlingen. Plak ze erin of lees ze in uit een bestand: Excel of CSV (bv. uit Smartschool), PDF, Word, tekst of een foto/scan van een klaslijst (foto's en scans alleen in de geïnstalleerde app). KrijtLijn zoekt de namen op je eigen pc en zet ze meteen in de lijst; kijk ze even na. De lijst blijft op je pc en gaat zelf nooit naar Claude.
+- Elke naam uit die lijst wordt [leerling] in alles wat naar Claude gaat: je vragen, je vaste voorwaarden, je vaste opbouw en de tekst uit je opgeladen Word-, Excel-, CSV-, tekst- en PDF-bestanden. Ook met of zonder accent ("Zoe" en "Zoë").
+- Foto's en scans gaan nooit meer zomaar mee. In de geïnstalleerde app leest KrijtLijn ze eerst zelf (op je eigen pc) en maakt de namen die het herkent zwart. Je krijgt elk beeld te zien. Je kunt er zelf nog vakken zwart over slepen, bv. over een handgeschreven naam, en kiest dan of het verstuurd wordt.
+- Spraak is weg: de microfoonknop bij de assistent bestaat niet meer (een stem kan namen bevatten).
+
+**KrijtLijn verwijderen**
+- Nieuw bij Instellingen › Gegevens en hulp: "KrijtLijn verwijderen". Dat wist al je gegevens van je pc en kopieert een opdracht voor Claude Code die KrijtLijn ook uit je Claude-account en uit de installatiemap haalt.
+
 ## 0.2.23 (11 december 2026)
 
 Een grote opkuisbeurt: KrijtLijn is grondig nagekeken en een tachtigtal fouten zijn verbeterd. De belangrijkste:

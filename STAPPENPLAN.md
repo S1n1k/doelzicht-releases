@@ -45,7 +45,7 @@ Kopieer deze opdracht volledig (knop rechtsboven in het grijze vak) en plak ze i
 Zet KrijtLijn in mijn Claude-account of werk het bij.
 1. Download https://github.com/S1n1k/krijtlijn-releases/releases/latest/download/KrijtLijn-Claude.zip en pak het uit in de map "krijtlijn-code" in deze werkmap (vervang wat er al stond). Gebruik daarvoor wat al in Windows of macOS zit (PowerShell, curl of tar). Ontbreekt er een programma, installeer dan niets: stop en zeg me wat er ontbreekt.
 2. Publiceer die map met publish_files: elk bestand met zijn pad binnen die map als "as".
-3. Heb ik al een artifact met de titel "KrijtLijn", "Doelzicht" of "Klaskompas" (oude namen)? Publiceer dan een nieuwe versie daarvan, met de titel "KrijtLijn". Anders: maak een nieuwe privé-artifact met de titel "KrijtLijn" en het icoon "pencil", en geef hem daarna de capabilities desktop, sample (met images), downloads en dictation.
+3. Heb ik al een artifact met de titel "KrijtLijn", "Doelzicht" of "Klaskompas" (oude namen)? Publiceer dan een nieuwe versie daarvan, met de titel "KrijtLijn"; heeft hij nog de capability dictation, declareer daarna desktop, sample (met images) en downloads zonder dictation. Anders: maak een nieuwe privé-artifact met de titel "KrijtLijn" en het icoon "pencil", en geef hem daarna de capabilities desktop, sample (met images) en downloads. Geen dictation (geen spraak: stemmen kunnen namen bevatten).
 4. Open de link meteen in mijn standaardbrowser (Windows: start "" "<link>", macOS: open "<link>") en geef me de link. Zeg er in één zin bij wat ik nog moet doen: was KrijtLijn nieuw, klik dan in de browser op "Installeer als app" en daarna in de app op "Geef toegang"; was het een update, open dan de app en klik op "Geef toegang".
 ```
 
