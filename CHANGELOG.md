@@ -1,5 +1,17 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.16 (11 december 2026)
+
+**Uploadzone**
+- In de uploadzone staat nu een **checklist**: groen ✓ als een soort document er al is, rood ✗ als het nog ontbreekt. Zo zie je meteen of alles van je school is toegevoegd.
+- Zet je **uurrooster**, **schoolkalender** of **examenrooster** in de uploadzone, dan leest KrijtLijn het meteen in voor je agenda en jaarplanning. Een nieuw uurrooster later in het jaar geldt vanaf vandaag; het oude blijft gelden tot gisteren.
+- **Toetssjablonen** staan niet meer apart in het menu: zet je sjabloon in de uploadzone. Naam aanpassen of een standaardsjabloon kiezen doe je via **Sjablonen beheren** in de checklist.
+
+**Kleiner**
+- TOP-X: koos je **Eigen werkvorm…**, dan kon je niet meer terug. Nu blijft de keuzelijst staan, en je eigen werkvorm blijft daarna kiesbaar.
+- **Kopieer voor Smartschool** is nu altijd oranje, in elk kleurenschema.
+- **Alles wissen** heeft een rode gloed, die sterker pulseert als je nog eens moet klikken.
+
 ## 0.2.15 (11 december 2026)
 
 **Rooster en kalender**
