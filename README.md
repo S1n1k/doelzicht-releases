@@ -7,7 +7,9 @@
 
 KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen mee voor en houdt je planning bij, met hulp van Claude. KrijtLijn werkt in Claude zelf: je gebruikt je **eigen Claude-abonnement**, zonder API-sleutel of licentie, en je gegevens blijven op je eigen pc.
 
-📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)**
+🪜 **[Stappenplan met schermafbeeldingen: installeren en aan de slag](STAPPENPLAN.md)** (begin hier)
+
+📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)** (kort, met problemen en privacy)
 
 Nieuwste versie: **0.2.19** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 

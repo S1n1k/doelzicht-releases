@@ -82,7 +82,7 @@
 
 **Rooster en instellingen**
 - **Roosters met datums** (bv. een examenrooster of proefwerkweek): laat Claude ze inlezen of maak ze zelf. Ze verschijnen in paars in je agenda.
-- In Instellingen vul je je **afkorting** in zoals op de roosters van de school (bv. LEHTH). Claude haalt dan alleen jouw lessen, examens en toezichten uit een schoolrooster.
+- In Instellingen vul je je **afkorting** in zoals op de roosters van de school (bv. PEESA). Claude haalt dan alleen jouw lessen, examens en toezichten uit een schoolrooster.
 - Naast elk menu-item staat een rood **vuilbakje** om alles van dat scherm in één keer te wissen. Er wordt eerst een back-up gemaakt.
 
 

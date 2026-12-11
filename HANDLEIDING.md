@@ -1,5 +1,7 @@
 # KrijtLijn installeren
 
+Eerste keer? Volg het **[stappenplan met schermafbeeldingen](STAPPENPLAN.md)**.
+
 KrijtLijn werkt in Claude. Je gebruikt je **eigen Claude-abonnement**: geen API-sleutel, geen licentiecode. Je gegevens blijven op je eigen pc.
 
 > ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen: niet in het klasprofiel, niet in een opdracht, niet in een opgeladen document. Gebruik altijd **nummers** ("Leerling 1", "Leerling 2"). Wat je aan de AI vraagt, gaat naar Anthropic.
