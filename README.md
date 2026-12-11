@@ -11,6 +11,8 @@ KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)** (kort, met problemen en privacy)
 
+☕ **[Steun KrijtLijn op Ko-fi](https://ko-fi.com/krijtlijn)**: KrijtLijn is en blijft gratis. Bespaart het je tijd, dan helpt een koffie om het verder te verbeteren.
+
 Nieuwste versie: **0.2.20** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in KrijtLijn altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.

@@ -194,3 +194,4 @@ KrijtLijn kijkt bij elk openen of er een nieuwe versie is. Is die er, dan staat 
 - **Hulp in de app**: klik op een **?** naast een titel voor korte uitleg.
 - **Opmerkingen in Claude**: Claude laat je op elke pagina opmerkingen geven. Dat heb je voor KrijtLijn niet nodig. Fouten of wensen meld je beter via **Instellingen › Feedback** of [een melding op GitHub](https://github.com/S1n1k/krijtlijn-releases/issues/new) (openbaar: geen gegevens van leerlingen).
 - **Problemen?** Kijk bij [Problemen in de handleiding](HANDLEIDING.md#problemen).
+- **KrijtLijn steunen?** KrijtLijn is gratis. Wil je toch iets teruggeven, dan kan dat met [een koffie op Ko-fi](https://ko-fi.com/krijtlijn). Nooit verplicht.
