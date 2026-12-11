@@ -1,5 +1,10 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.21 (11 december 2026)
+
+**Steun KrijtLijn**
+- KrijtLijn is en blijft gratis. Wil je toch iets teruggeven, dan kan dat nu met een koffie op **Ko-fi**: via het gloeiende hartje onderaan het menu, de knop **Steun KrijtLijn** naast de tabbladen in Instellingen, of de kaart in Instellingen › Gegevens en hulp. Je hebt geen account nodig en KrijtLijn stuurt geen gegevens mee. Nooit verplicht.
+
 ## 0.2.20 (11 december 2026)
 
 **Stappenplan voor collega's**
