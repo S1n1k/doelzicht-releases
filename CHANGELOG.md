@@ -1,5 +1,18 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.17 (11 december 2026)
+
+**Alles opladen in de uploadzone**
+- Uurrooster, schoolkalender en examenrooster laad je nu **alleen nog op in de uploadzone**. Op het scherm Rooster en kalender kijk je ze na en pas je ze aan.
+- Verandert je uurrooster tijdens het schooljaar? Vul in de uploadzone **"Nieuw uurrooster geldt vanaf"** in en zet het nieuwe rooster erin. Leeg laten = vanaf vandaag.
+
+**Menu**
+- **Wat Claude gebruikt** staat niet meer in het menu: of je schooldocumenten compleet zijn, zie je in de checklist van de uploadzone. Wat Claude voor één opdracht meekrijgt, open je met de link **"Wat gebruikt Claude hiervoor?"** bij elk formulier.
+- Het **weersymbool** staat nu groter naast KrijtLijn, en beweegt mee met het weer: de zon draait, wolken drijven, regen druppelt en bij onweer flitst het.
+
+**TOP-X**
+- Bij elk document in de uploadzone kun je nu ook **TOP-X** aanvinken bij "Geldt voor". Je bestaande documenten die voor lesfiches golden, gelden automatisch ook voor TOP-X.
+
 ## 0.2.16 (11 december 2026)
 
 **Uploadzone**

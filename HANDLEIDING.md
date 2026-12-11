@@ -30,7 +30,7 @@ Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude do
 7. In de browser bovenaan staat: **"Je werkt in de browser: hier wordt niets bewaard."** Klik daar op **Installeer als app** en volg de stappen van Claude. KrijtLijn wordt dan een app op je pc, en vanaf dan open je hem zoals elke andere app.
 8. In de app bovenaan staat dat de app toegang tot je bestanden nodig heeft. Klik op **Geef toegang** en sta het toe. Je gegevens komen dan in de map **KrijtLijn** in je gebruikersmap. Ze blijven alleen op je eigen pc.
 9. Typ je naam in het welkomvenster. Een rondleiding door de app start je bij **Instellingen**.
-10. **Weer (optioneel):** vul bij **Instellingen › Weergave › Plaats voor het weer** je gemeente in. Laat je dat leeg, dan toont het symbooltje het weer in Brussel.
+10. **Weer (optioneel):** vul bij **Instellingen › Weergave › Plaats voor het weer** je gemeente in. Het weersymbool staat naast KrijtLijn, bovenaan links. Laat je de plaats leeg, dan toont het het weer in Brussel.
 11. **Open laten na sluiten (optioneel):** klik bij **Instellingen › Sluiten** op **Zet in het systeemvak** en sta het toe. KrijtLijn krijgt dan een icoon rechts onderaan bij de klok. Sluit je het venster, dan blijft KrijtLijn meestal open op de achtergrond; klik op het icoon om het terug te halen. Echt afsluiten: rechtsklik op het icoon en kies **Exit**.
 
 ## Claude in Chrome (optioneel, voor Skore)
