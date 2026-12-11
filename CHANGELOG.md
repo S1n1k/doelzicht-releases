@@ -1,5 +1,15 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.20 (11 december 2026)
+
+**Stappenplan voor collega's**
+- Nieuw op GitHub: een **stappenplan met schermafbeeldingen** dat collega's van installeren tot hun eerste lesfiche begeleidt.
+
+**Kleine verbeteringen**
+- Open je KrijtLijn gewoon in de browser (niet geïnstalleerd), dan is de rondleiding niet verplicht: daar wordt niets bewaard.
+- Het voorbeeld bij je afkorting is nu een neutraal voorbeeld (PEESA).
+- De rondleiding zegt juist waar je het schoollogo toevoegt (Weergave › Persoonlijke assistent), en de knop "Verwijder logo" is niet meer zo breed.
+
 ## 0.2.19 (11 december 2026)
 
 **Installeren**
