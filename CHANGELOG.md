@@ -1,5 +1,44 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.23 (11 december 2026)
+
+Een grote opkuisbeurt: KrijtLijn is grondig nagekeken en een tachtigtal fouten zijn verbeterd. De belangrijkste:
+
+**Privacy**
+- Namen van leerlingen worden nog grondiger weggelaten voor er iets naar Claude gaat: ook als de klaslijst met de familienaam begint ("Janssens Ben"), in hoofdletters staat, een dubbele voornaam (Jean-Pierre), een apostrof (O'Brien, D'Hondt) of Turkse letters heeft. Gewone woorden als "de", "van", "ik ben" en "al" blijven gewoon staan.
+- De naam van een bestand dat je kiest, gaat niet meer mee naar Claude.
+- Het klasprofiel wordt bij TOP-X niet meer in je gegevens bewaard terwijl de documenten gemaakt worden.
+
+**Je gegevens**
+- Na een nieuwe versie start KrijtLijn na "Geef toegang" weer gewoon met al je gegevens.
+- Een roosterversie verwijderen houdt uitgevallen lessen, notities in de agenda en gekoppelde studietaken op hun plaats.
+- "Nieuw schooljaar" wist niets meer van wat al voor het volgende schooljaar klaarstaat.
+- "Alles wissen" ruimt echt alles op, ook de oude mappen.
+- Een back-up terugzetten tekent alles meteen opnieuw.
+
+**Jaarplanning en agenda**
+- "Lesuren per week" telt alleen het rooster dat nu geldt (vroeger telden oude roosterversies mee, en plande Claude te veel lessen).
+- Een inhaalplan toepassen houdt je lesfiches gekoppeld aan hun les.
+- Examenroosters met alleen datums (zonder uur) worden niet meer weggegooid: ze staan als "Hele dag" in je agenda.
+- Een studietaak koppelt alleen nog aan een les van dezelfde klas én hetzelfde vak.
+
+**Uploadzone**
+- Een bestand als "Toezichtrooster" of "Rooster oudercontact" vervangt je uurrooster niet meer.
+- De checklist wordt meteen groen zodra een rooster of kalender is ingelezen.
+- CSV-bestanden uit Excel behouden hun accenten (é, ë).
+
+**Lesfiches, toetsen en TOP-X**
+- Enter in het zoekvak van de doelkiezer maakt geen lesfiche of toets meer aan.
+- Een tweede opdracht start niet meer terwijl de eerste nog loopt; de stopknop werkt overal.
+- TOP-X "Maak de documenten" werkt weer, en wie de werkvorm wijzigt, krijgt het document opnieuw.
+- Je vaste opbouw geldt nu ook bij het omzetten van bestaande lesfiches en studietaken (Wat heb ik al).
+- De kwaliteitscheck herkent punten op het blad beter ("(1 punt)", "3 ptn") en ziet "duid het juiste punt aan" niet meer als punten.
+
+**Exporteren**
+- Het woordweb van de vaktaal gaat nu mee als afbeelding naar Word, de zip en bij Kopiëren.
+- Excel-, PowerPoint- en zipbestanden lopen niet meer vast op vreemde tekens; PowerPoint zet tabellen netjes in punten.
+- Feedback die al klaar was, krijgt de nieuwe naam als je een leerling hernoemt.
+
 ## 0.2.22 (11 december 2026)
 
 - Het gloeiende hartje om KrijtLijn te steunen staat nu bovenaan in het menu, naast het weer.
