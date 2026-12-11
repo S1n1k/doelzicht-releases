@@ -2,6 +2,7 @@
 
 Dit stappenplan neemt je stap voor stap mee: van installeren tot je eerste lesfiche. Reken op een kwartier.
 KrijtLijn is gemaakt door **Thomas L.**, leerkracht.
+KrijtLijn is gratis. Helpt het je? [♥ Trakteer op een koffie](https://ko-fi.com/krijtlijn) (nooit verplicht).
 
 > ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen. Gebruik altijd nummers ("Leerling 1"). Wat je aan Claude vraagt, gaat naar Anthropic.
 

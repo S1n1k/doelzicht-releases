@@ -3,6 +3,8 @@
   <img alt="KrijtLijn" src="merk/krijtlijn-banner.png" width="420">
 </picture>
 
+<p align="center"><a href="https://ko-fi.com/krijtlijn"><img alt="Steun KrijtLijn op Ko-fi" src="https://img.shields.io/badge/%E2%99%A5%20Steun%20KrijtLijn-Trakteer%20op%20een%20koffie-e0313b?style=for-the-badge&logo=kofi&logoColor=white&labelColor=9e1b24"></a></p>
+
 *Vroeger Doelzicht en Klaskompas. Een rechte lijn door je lesvoorbereiding.*
 
 KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen mee voor en houdt je planning bij, met hulp van Claude. KrijtLijn werkt in Claude zelf: je gebruikt je **eigen Claude-abonnement**, zonder API-sleutel of licentie, en je gegevens blijven op je eigen pc.
@@ -11,9 +13,14 @@ KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)** (kort, met problemen en privacy)
 
-☕ **[Steun KrijtLijn op Ko-fi](https://ko-fi.com/krijtlijn)**: KrijtLijn is en blijft gratis. Bespaart het je tijd, dan helpt een koffie om het verder te verbeteren.
-
 Nieuwste versie: **0.2.21** (11 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+
+> [!IMPORTANT]
+> ### ☕ KrijtLijn is gratis. Help je mee om het zo te houden?
+> KrijtLijn wordt gemaakt door een leerkracht, 's avonds en in het weekend. Bespaart het je tijd, trakteer dan op een koffie: elke bijdrage gaat naar het verder bouwen en verbeteren.
+> 🎯 **Huidig doel:** een jaar Claude voor KrijtLijn (€216).
+>
+> **[♥ Trakteer op een koffie via Ko-fi](https://ko-fi.com/krijtlijn)** · zonder account, met bankkaart of PayPal · nooit verplicht
 
 > ⚠️ **Nooit namen van leerlingen.** Gebruik in KrijtLijn altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
@@ -71,6 +78,12 @@ Gebruik **Instellingen › Feedback** in KrijtLijn, of [maak hier een melding](h
 ---
 
 Deze repository bevat alleen de bestanden om KrijtLijn in Claude te zetten (bij [Releases](https://github.com/S1n1k/krijtlijn-releases/releases)); de broncode is niet openbaar. De Windows-app wordt niet meer aangeboden.
+
+## ☕ Steun KrijtLijn
+
+KrijtLijn is en blijft gratis voor iedereen. Wil je toch iets teruggeven? Een koffie op Ko-fi helpt om KrijtLijn verder te verbeteren. Op de Ko-fi-pagina kan je ook stemmen over wat er als volgende komt.
+
+<p align="center"><a href="https://ko-fi.com/krijtlijn"><img alt="Steun KrijtLijn op Ko-fi" src="https://img.shields.io/badge/%E2%99%A5%20Steun%20KrijtLijn-Trakteer%20op%20een%20koffie-e0313b?style=for-the-badge&logo=kofi&logoColor=white&labelColor=9e1b24"></a></p>
 
 ## Rechten
 
