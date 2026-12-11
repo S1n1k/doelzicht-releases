@@ -1,5 +1,23 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.18 (11 december 2026)
+
+**Leerlijn per graad**
+- Onder **Jaarplanning** maakt Claude uit je leerplan een **leerlijn**: welke doelen in welk jaar van de graad aan bod komen, hoe ze opbouwen en welke lijnen door alle jaren lopen. De leerlijn komt ook in de uploadzone (bij Leerlijnen), zodat je jaarplanning, lesfiches en toetsen ze volgen.
+
+**Kwaliteitscheck met vinkje**
+- Na het maken van een toets, examen of lesfiche leest Claude ze **meteen na** (met het ROK-kader uit de uploadzone als je dat hebt). Zonder werkpunten krijgt het blad een **groen ✓** in de lijst, met werkpunten een **oranje ⚠** met het aantal. Uitzetten kan in Instellingen › Claude.
+
+**Uploadzone**
+- De **soorten** in de uploadzone zijn nu precies de puntjes van de checklist (plus "Andere"). Je bestaande documenten worden automatisch omgezet.
+- Nieuw puntje: **Didactische fiches**.
+- Vink in de checklist uit wat **jij niet nodig** hebt: het wordt grijs en telt niet mee.
+
+**Instellingen**
+- Kies je **scholenkoepel**: Claude volgt dan de leerplannen en de visie van die koepel.
+- Voeg het **logo van je school** toe: het staat klein naast Instellingen in het menu.
+- **Alles wissen** is nu een rode knop met witte letters.
+
 ## 0.2.17 (11 december 2026)
 
 **Alles opladen in de uploadzone**

@@ -47,6 +47,8 @@ Had je de app al als Doelzicht of Klaskompas? Dan werk je hem gewoon bij zoals h
 
 KrijtLijn kijkt bij elk openen of er een nieuwe versie is. Is die er, dan staat je assistent in vuur en vlam, met het label **Nieuwe versie!**, en zwaait hij naar je. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt KrijtLijn opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
 
+**Opmerkingen in Claude**: Claude laat je op elke artifact opmerkingen geven door ergens in de pagina te klikken. Dat is een functie van Claude, niet van KrijtLijn: je hebt ze niet nodig. Vraag je Claude om die opmerkingen uit te voeren, dan past hij alleen jouw eigen exemplaar aan. Bij de volgende update wordt dat overschreven. Fouten of wensen meld je dus beter aan de maker, dan krijgt iedereen ze.
+
 Wil je ook een e-mail bij elke nieuwe versie? Klik op [de GitHub-pagina](https://github.com/S1n1k/krijtlijn-releases) op **Watch › Custom › Releases** (je hebt daarvoor een GitHub-account nodig).
 
 ## Problemen
