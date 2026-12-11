@@ -1,11 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="merk/krijtlijn-banner-donker.png">
-  <img alt="KrijtLijn" src="merk/krijtlijn-banner.png" width="420">
-</picture>
+<img alt="KrijtLijn: een rechte lijn door je lesvoorbereiding" src="merk/krijtlijn-cover.png" width="100%">
 
 <p align="center"><a href="https://ko-fi.com/krijtlijn"><img alt="Steun KrijtLijn op Ko-fi" src="https://img.shields.io/badge/%E2%99%A5%20Steun%20KrijtLijn-Trakteer%20op%20een%20koffie-e0313b?style=for-the-badge&logo=kofi&logoColor=white&labelColor=9e1b24"></a></p>
 
-*Vroeger Doelzicht en Klaskompas. Een rechte lijn door je lesvoorbereiding.*
+*Vroeger Doelzicht en Klaskompas.*
 
 KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen mee voor en houdt je planning bij, met hulp van Claude. KrijtLijn werkt in Claude zelf: je gebruikt je **eigen Claude-abonnement**, zonder API-sleutel of licentie, en je gegevens blijven op je eigen pc.
 
