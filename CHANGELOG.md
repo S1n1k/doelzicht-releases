@@ -1,5 +1,10 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.22 (11 december 2026)
+
+- Het gloeiende hartje om KrijtLijn te steunen staat nu bovenaan in het menu, naast het weer.
+- Op de Ko-fi-pagina kan je stemmen over wat er als volgende in KrijtLijn komt.
+
 ## 0.2.21 (11 december 2026)
 
 **Steun KrijtLijn**
